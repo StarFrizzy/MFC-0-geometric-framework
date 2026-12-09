@@ -40,5 +40,12 @@
 \theoremstyle{remark}
 \newtheorem*{remark}{Remark}
 
+% ---------- Title ----------
+% Common title of the series; each document sets only its own subtitle:
+%     \mfgsubtitle{Basics}
+\newcommand{\mfgtitle}{A Triangle Shape Functional That Does Not Distinguish\\
+Acute from Obtuse Triangles at Infinity}
+\newcommand{\mfgsubtitle}[1]{\title{\mfgtitle\\[0.8em]\Large #1}}
+
 % ---------- Author ----------
 \author{Laurent MIMOUN\\\texttt{mimounl@gmail.com}}
