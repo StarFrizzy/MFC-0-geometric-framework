@@ -1,0 +1,44 @@
+% ==========================================================
+% MFG — common preamble, shared by every MFG document
+% Usage, in each main file:
+%     \documentclass[10pt]{article}
+%     \input{mfg_preamble}
+% ==========================================================
+
+% ---------- Page layout ----------
+\usepackage[a4paper, margin=2cm]{geometry}
+
+% ---------- Fonts and encoding ----------
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+
+% ---------- Mathematics ----------
+\usepackage{amsmath, amssymb, amsthm}
+
+% ---------- Figures, colours, links ----------
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    citecolor=black,
+    urlcolor=blue
+}
+\graphicspath{{./}{figures/}}
+
+% ---------- Statement environments ----------
+\theoremstyle{plain}
+\newtheorem*{proposition}{Proposition}
+\newtheorem*{lemma}{Lemma}
+
+\theoremstyle{definition}
+\newtheorem*{definition}{Definition}
+\newtheorem*{convention}{Convention}
+
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+
+% ---------- Author ----------
+\author{Laurent MIMOUN\\\texttt{mimounl@gmail.com}}
