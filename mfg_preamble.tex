@@ -26,6 +26,7 @@
     citecolor=black,
     urlcolor=blue
 }
+\usepackage{orcidlink}   % ORCID logo, clickable (loaded after hyperref)
 \graphicspath{{./}{figures/}}
 
 % ---------- Statement environments ----------
@@ -48,8 +49,8 @@ on Triangle Shapes}
 \newcommand{\mfgsubtitle}[1]{\title{\mfgtitle\\[0.8em]\Large #1}}
 
 % ---------- Author and date ----------
-% Personal information hidden for now (uncomment to restore):
-% \author{Laurent MIMOUN\\\texttt{mimounl@gmail.com}}
-\author{}
-% Date hidden for now (remove the line below to print today's date):
-\date{}
+% Author name and ORCID iD (the public e-mail address is on the ORCID page).
+\author{Laurent MIMOUN\,\orcidlink{0009-0001-3093-2816}\\
+  \small \href{https://orcid.org/0009-0001-3093-2816}{https://orcid.org/0009-0001-3093-2816}}
+% Year only
+\date{2026}
