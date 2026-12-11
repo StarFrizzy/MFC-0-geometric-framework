@@ -41,6 +41,26 @@
 \theoremstyle{remark}
 \newtheorem*{remark}{Remark}
 
+% ---------- Work in progress ----------
+% Section or subsection currently being written. Usage:
+%     \section{...}
+%     \begin{inprogress}
+%       ...
+%     \end{inprogress}
+% Remove the environment once the section is validated.
+\usepackage{tcolorbox}
+\tcbuselibrary{skins, breakable}
+\definecolor{mfgwip}{RGB}{176,96,0}
+\newtcolorbox{inprogress}{
+  enhanced, breakable, sharp corners,
+  colback=mfgwip!6, colframe=mfgwip,
+  boxrule=0pt, leftrule=2.5pt, titlerule=0pt,
+  left=6pt, right=6pt, top=2pt, bottom=6pt,
+  title={Work in progress},
+  fonttitle=\small\bfseries\sffamily,
+  coltitle=mfgwip, colbacktitle=mfgwip!6
+}
+
 % ---------- Title ----------
 % Common title of the series; each document sets only its own subtitle:
 %     \mfgsubtitle{Basics}
