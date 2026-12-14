@@ -179,27 +179,56 @@ comportement non trivial~; pour la construction elliptique, par exemple, ce
 facteur est~$\lambda - 1$.
 
 \paragraph{Réduction du domaine d'étude.}
-Renommer les sommets par une permutation circulaire ($A \to B \to C \to A$)
-conserve l'ordre de parcours et ne change pas $\mathcal{F}$, ce qui permet de
-supposer, par exemple, que $[BC]$ est le plus grand côté~; échanger deux
-sommets, au contraire, inverse l'ordre de parcours et change en général la
-valeur de~$\mathcal{F}$.
+Un triangle est déterminé par deux de ses angles, $A$ et~$B$, le troisième
+étant $C = \pi - A - B$, et par l'ordre de parcours de ses sommets, qui est
+fixé. Les couples d'angles décrivent le domaine
+\[
+\mathcal{D} = \{(A,B) \mid A > 0,\ B > 0,\ A + B < \pi\}.
+\]
+Les triangles isocèles, sur les droites $A = B$, $B = C$ et $C = A$,
+découpent $\mathcal{D}$ en six régions, les chambres de
+Weyl~\cite{humphreys}, une pour chaque ordre des angles
+(figure~\ref{fig:study-domain}). Renommer les sommets par une permutation
+circulaire ($A \to B \to C \to A$) conserve l'ordre de parcours et ne change
+pas~$\mathcal{F}$~: chaque triangle apparaît donc trois fois
+dans~$\mathcal{D}$, avec la même valeur de~$\mathcal{F}$. Échanger deux
+sommets inverse l'ordre de parcours et donne l'image du triangle par une
+réflexion, qui est un autre triangle. Le domaine d'étude est donc formé de
+deux chambres voisines, $A \ge B \ge C$ et $A \ge C \ge B$, c'est-à-dire des
+triangles dont le plus grand côté est~$[BC]$.
+
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_study_domain.pdf}{%
+  \includegraphics[width=0.42\textwidth]{fig_study_domain.pdf}%
+}{%
+  \fbox{\parbox{0.6\textwidth}{\centering\small
+    Figure \texttt{fig\_study\_domain.pdf} pas encore générée.}}%
+}
+\caption{Le domaine~$\mathcal{D}$ des angles $(A,B)$, découpé en six
+chambres par les triangles isocèles (droites en pointillés). Les deux chambres
+colorées, $A \ge B \ge C$ et $A \ge C \ge B$, forment le domaine d'étude~; le
+point noir est le triangle équilatéral. Notebook~: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/0-geometric-framework/notebooks/fig_study_domain.ipynb}{ouvrir dans Colab}.}
+\label{fig:study-domain}
+\end{figure}
 
 \paragraph{Sens de parcours.}
 Inverser l'ordre de parcours revient à remplacer le triangle par son image
 par une réflexion~: si $\mathcal{F}_-$ désigne la fonctionnelle obtenue avec
 l'ordre inverse et $\overline{T}$ l'image de~$T$ par une réflexion, alors
 $\mathcal{F}_-(T) = \mathcal{F}(\overline{T})$. Étudier $\mathcal{F}$ sur
-tout le domaine, de part et d'autre des triangles isocèles, donne donc
-aussi~$\mathcal{F}_-$~; les deux fonctionnelles coïncident sur les triangles
-isocèles.
+les deux chambres du domaine d'étude donne donc aussi~$\mathcal{F}_-$~; les
+deux fonctionnelles coïncident sur les triangles isocèles.
 \end{inprogress}
 
 \clearpage
-\begin{thebibliography}{1}
+\begin{thebibliography}{9}
 \bibitem{kimberling-etc}
 C.~Kimberling, \emph{Encyclopedia of Triangle Centers (ETC)},
 \url{https://faculty.evansville.edu/ck6/encyclopedia/ETC.html}.
+\bibitem{humphreys}
+J.~E.~Humphreys, \emph{Reflection Groups and Coxeter Groups}, Cambridge
+Studies in Advanced Mathematics~29, Cambridge University Press, 1990.
 \end{thebibliography}
 
 \end{document}

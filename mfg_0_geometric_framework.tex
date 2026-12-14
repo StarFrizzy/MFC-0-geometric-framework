@@ -203,27 +203,55 @@ behaviour; for the elliptic construction, for instance, this factor
 is~$\lambda - 1$.
 
 \paragraph{Reduction of the study domain.}
-Renaming the vertices by a cyclic permutation ($A \to B \to C \to A$)
-preserves the order of traversal and leaves $\mathcal{F}$ unchanged, which
-allows one to assume, for instance, that $[BC]$ is the longest side;
-exchanging two vertices, on the contrary, reverses the order of traversal
-and changes the value of~$\mathcal{F}$ in general.
+A triangle is determined by two of its angles, $A$ and~$B$, the third one
+being $C = \pi - A - B$, together with the order of traversal of its
+vertices, which is fixed. The pairs of angles describe the domain
+\[
+\mathcal{D} = \{(A,B) \mid A > 0,\ B > 0,\ A + B < \pi\}.
+\]
+The isosceles triangles, on the lines $A = B$, $B = C$ and $C = A$, divide
+$\mathcal{D}$ into six regions, the Weyl chambers~\cite{humphreys}, one for
+each ordering of the angles (Figure~\ref{fig:study-domain}). Renaming the
+vertices by a cyclic permutation ($A \to B \to C \to A$) preserves the order
+of traversal and leaves $\mathcal{F}$ unchanged: each triangle therefore
+appears three times in~$\mathcal{D}$, with the same value of~$\mathcal{F}$.
+Exchanging two vertices reverses the order of traversal and gives the image
+of the triangle under a reflection, which is another triangle. The study
+domain therefore consists of two adjacent chambers, $A \ge B \ge C$ and
+$A \ge C \ge B$, that is, the triangles whose longest side is~$[BC]$.
+
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_study_domain.pdf}{%
+  \includegraphics[width=0.42\textwidth]{fig_study_domain.pdf}%
+}{%
+  \fbox{\parbox{0.6\textwidth}{\centering\small
+    Figure \texttt{fig\_study\_domain.pdf} not yet generated.}}%
+}
+\caption{The domain~$\mathcal{D}$ of the angles $(A,B)$, divided into six
+chambers by the isosceles triangles (dashed lines). The two coloured
+chambers, $A \ge B \ge C$ and $A \ge C \ge B$, form the study domain; the
+black dot is the equilateral triangle. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/0-geometric-framework/notebooks/fig_study_domain.ipynb}{open in Colab}.}
+\label{fig:study-domain}
+\end{figure}
 
 \paragraph{Order of traversal.}
 Reversing the order of traversal amounts to replacing the triangle by its
 image under a reflection: if $\mathcal{F}_-$ denotes the functional obtained
 with the reverse order and $\overline{T}$ the image of~$T$ under a
 reflection, then $\mathcal{F}_-(T) = \mathcal{F}(\overline{T})$. Studying
-$\mathcal{F}$ on the whole domain, on both sides of the isosceles triangles,
-therefore also gives~$\mathcal{F}_-$; the two functionals coincide on
-isosceles triangles.
+$\mathcal{F}$ on the two chambers of the study domain therefore also
+gives~$\mathcal{F}_-$; the two functionals coincide on isosceles triangles.
 \end{inprogress}
 
 \clearpage
-\begin{thebibliography}{1}
+\begin{thebibliography}{9}
 \bibitem{kimberling-etc}
 C.~Kimberling, \emph{Encyclopedia of Triangle Centers (ETC)},
 \url{https://faculty.evansville.edu/ck6/encyclopedia/ETC.html}.
+\bibitem{humphreys}
+J.~E.~Humphreys, \emph{Reflection Groups and Coxeter Groups}, Cambridge
+Studies in Advanced Mathematics~29, Cambridge University Press, 1990.
 \end{thebibliography}
 
 \end{document}
