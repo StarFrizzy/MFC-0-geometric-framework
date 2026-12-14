@@ -1,0 +1,151 @@
+% ==========================================================
+% Version française (facultative, non officielle) du document 0.
+% La version de référence est mfg_0_geometric_framework.tex (anglais) ;
+% ce fichier peut être désynchronisé.
+% ==========================================================
+\documentclass[10pt]{article}
+\input{mfg_preamble}
+
+% ---------- Adaptations françaises (sans babel) ----------
+\renewcommand{\mfgtitle}{Une famille de fonctionnelles à un paramètre\\
+sur les formes de triangles}
+\renewcommand{\abstractname}{Résumé}
+\renewcommand{\refname}{Références}
+\renewcommand{\figurename}{Figure}
+\renewtcolorbox{inprogress}{
+  enhanced, breakable, sharp corners,
+  colback=mfgwip!6, colframe=mfgwip,
+  boxrule=0pt, leftrule=2.5pt, titlerule=0pt,
+  left=6pt, right=6pt, top=2pt, bottom=6pt,
+  title={Travail en cours},
+  fonttitle=\small\bfseries\sffamily,
+  coltitle=mfgwip, colbacktitle=mfgwip!6
+}
+
+\mfgsubtitle{Socle géométrique des fonctionnelles à un paramètre}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Ce travail porte sur les formes de triangles, c'est-à-dire les triangles
+considérés à similitude près. Chaque forme peut être représentée, par exemple,
+par un triangle inscrit dans un cercle de rayon~$1$. Nous cherchons à
+construire une fonctionnelle de la forme du triangle dépendant d'un
+paramètre~$\lambda$, qui a lui aussi une définition géométrique. Le
+paramètre~$\lambda$ est un facteur d'étirement de la construction. Il permet de
+passer d'informations locales sur le triangle, pour $\lambda$ petit, à un
+comportement asymptotique quand $\lambda \to +\infty$.
+
+Dans cet objectif, nous nous fixons un socle géométrique sur lequel plusieurs
+constructions, dépendant toutes du paramètre~$\lambda$, peuvent être choisies
+librement. Nous sommes d'abord partis de la construction la plus simple,
+circulaire (la fonctionnelle~$S$). Contrairement à ce qui était recherché, le
+résultat ne dépend finalement pas du paramètre. Sur ce même socle, nous nous
+sommes alors orientés vers une construction un peu plus élaborée, elliptique
+(la fonctionnelle~$M$). En calculant l'expression de la fonctionnelle associée,
+nous constatons qu'elle dépend cette fois bien du paramètre géométrique.
+
+Dans ce premier document~:
+\begin{itemize}
+  \item nous précisons toutes les notations et conventions utilisées~;
+  \item nous présentons en détail le socle géométrique commun à toutes les
+        constructions~;
+  \item nous calculons et étudions complètement la fonctionnelle~$S$~;
+  \item pour faire le lien avec le document suivant, nous présentons la
+        construction elliptique et donnons, sans démonstration, la formule de
+        la fonctionnelle~$M$, qui dépend cette fois du paramètre~$\lambda$~;
+        le document suivant est consacré à l'étude exhaustive de cette
+        fonctionnelle sur l'espace des formes de triangles, suivant les
+        valeurs de~$\lambda$.
+\end{itemize}
+
+Ce n'est pas encore une théorie, car certains choix restent assez arbitraires.
+Nous explorons tout de même cette voie, ne serait-ce que pour le plaisir de
+faire certains calculs et d'obtenir des résultats simples.
+\end{abstract}
+
+% Contenu du document (nouvelle page, après le résumé)
+\clearpage
+
+\section{Constructions sur le socle géométrique}
+
+\subsection{Principe général d'une construction}
+
+\begin{inprogress}
+\paragraph{Formes de triangles.}
+On étudie les triangles à similitude près~: deux triangles qui se déduisent
+l'un de l'autre par une similitude du plan (composée d'une isométrie et d'une
+homothétie) ont la même \emph{forme}. Chaque forme a un représentant inscrit
+dans le cercle de rayon~$1$, unique à isométrie près. On ne considère donc que
+des triangles inscrits dans ce cercle.
+
+\paragraph{Centre de la construction.}
+Soit $ABC$ un tel triangle, et soit $O$ un centre du triangle au sens de
+Kimberling~\cite{kimberling-etc}, c'est-à-dire un point défini à partir du
+triangle, indépendamment de sa position, de sa taille et de l'ordre de ses
+sommets. Le point~$O$ n'est pas nécessairement le centre du cercle
+circonscrit.
+
+\paragraph{Le paramètre~$\lambda$.}
+Pour un réel $\lambda \ge 1$, on note $A'$, $B'$, $C'$ les images de $A$, $B$,
+$C$ par l'homothétie de centre~$O$ et de rapport~$\lambda$~:
+\[
+\overrightarrow{OA'} = \lambda\,\overrightarrow{OA}, \qquad
+\overrightarrow{OB'} = \lambda\,\overrightarrow{OB}, \qquad
+\overrightarrow{OC'} = \lambda\,\overrightarrow{OC}.
+\]
+Le point $A'$ est donc sur la demi-droite $[OA)$, et de même pour $B'$
+et~$C'$. Pour $\lambda = 1$, on a $A' = A$, $B' = B$, $C' = C$, et la
+construction est triviale.
+
+\paragraph{Points associés aux paires de sommets.}
+À chaque paire ordonnée de sommets, on associe un point du plan déterminé par
+ces deux seuls sommets, au moyen d'une même règle~$f$ pour les trois paires~:
+\[
+A_0 = f(B,C), \qquad B_0 = f(C,A), \qquad C_0 = f(A,B).
+\]
+On impose à la règle~$f$ d'être compatible avec les similitudes, c'est-à-dire
+$f\bigl(s(P),s(Q)\bigr) = s\bigl(f(P,Q)\bigr)$ pour toute similitude~$s$ du
+plan. On n'impose pas $f(P,Q) = f(Q,P)$, donc l'ordre des paires fait partie
+de la définition. Les points $A_0$, $B_0$, $C_0$ ne sont pas nécessairement
+sur les côtés du triangle~; le milieu du côté en est le cas le plus simple.
+
+\paragraph{Formes convexes.}
+Chaque sommet est associé à un côté issu de lui, selon l'ordre cyclique
+\[
+A \mapsto [AC], \qquad B \mapsto [BA], \qquad C \mapsto [CB].
+\]
+Au sommet~$A$, on associe à chaque $\lambda \ge 1$ une forme convexe
+$K_A(\lambda)$ qui contient $B_0$ en son intérieur et dont le bord passe
+par~$A'$. Les formes $K_A(\lambda)$ sont emboîtées~: pour $\lambda < \lambda'$,
+$K_A(\lambda)$ est contenue dans l'intérieur de $K_A(\lambda')$, et leurs
+bords ne se coupent pas. Elles ne sont pas en général homothétiques entre
+elles. On procède de même au sommet~$B$, avec les formes $K_B(\lambda)$ et le
+point~$C_0$, et au sommet~$C$, avec les formes $K_C(\lambda)$ et le
+point~$A_0$.
+
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_construction_principle.pdf}{%
+  \includegraphics[width=0.7\textwidth]{fig_construction_principle.pdf}%
+}{%
+  \fbox{\parbox{0.6\textwidth}{\centering\small
+    Figure \texttt{fig\_construction\_principle.pdf} pas encore générée.}}%
+}
+\caption{Construction au sommet~$A$ pour $\lambda = 1{,}4$. Le triangle $ABC$
+est inscrit dans le cercle unité~; les demi-droites $[OA)$, $[OB)$, $[OC)$
+sont en pointillés. Le bord de la forme $K_A(1)$ passe par~$A$ (ici aussi
+par~$C$)~; le bord de la forme $K_A(1{,}4)$ passe par~$A'$.}
+\label{fig:construction-principle}
+\end{figure}
+\end{inprogress}
+
+\begin{thebibliography}{1}
+\bibitem{kimberling-etc}
+C.~Kimberling, \emph{Encyclopedia of Triangle Centers (ETC)},
+\url{https://faculty.evansville.edu/ck6/encyclopedia/ETC.html}.
+\end{thebibliography}
+
+\end{document}
