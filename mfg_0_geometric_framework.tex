@@ -87,19 +87,82 @@ faire certains calculs et d'obtenir des résultats simples.
 
 \section{Constructions on the geometric framework}
 
-\begin{inprogress}
-We call a \emph{construction} on the geometric framework any procedure
-which, to a triangle and a value of the parameter~$\lambda$, associates a
-geometric object built from the three lines joining the circumcentre of the
-triangle to each of its vertices; the corresponding functional is defined
-from this object.
+\subsection{General principle of a construction}
 
-\medskip
-Points to be made precise:
-\begin{itemize}
-  \item how the parameter~$\lambda$ enters the construction of the object;
-  \item the operation that produces the functional from the object.
-\end{itemize}
+\begin{inprogress}
+\paragraph{Triangle shapes.}
+We study triangles up to similarity: two triangles that are mapped onto one
+another by a similarity of the plane (the composition of an isometry and a
+homothety) have the same \emph{shape}. Each shape has a representative
+inscribed in the circle of radius~$1$, unique up to isometry. We therefore
+only consider triangles inscribed in this circle.
+
+\paragraph{Centre of the construction.}
+Let $ABC$ be such a triangle, and let $O$ be a centre of the triangle in the
+sense of Kimberling~\cite{kimberling-etc}, that is, a point defined from the
+triangle independently of its position, its size and the order of its
+vertices. The point~$O$ is not necessarily the circumcentre.
+
+\paragraph{The parameter~$\lambda$.}
+For a real number $\lambda \ge 1$, we denote by $A'$, $B'$, $C'$ the images of
+$A$, $B$, $C$ under the homothety of centre~$O$ and ratio~$\lambda$:
+\[
+\overrightarrow{OA'} = \lambda\,\overrightarrow{OA}, \qquad
+\overrightarrow{OB'} = \lambda\,\overrightarrow{OB}, \qquad
+\overrightarrow{OC'} = \lambda\,\overrightarrow{OC}.
+\]
+Thus $A'$ lies on the half-line $[OA)$, and similarly for $B'$ and~$C'$.
+For $\lambda = 1$, we have $A' = A$, $B' = B$, $C' = C$, and the construction
+is trivial.
+
+\paragraph{Points associated with pairs of vertices.}
+With each ordered pair of vertices we associate a point of the plane,
+determined by these two vertices alone, by means of the same rule~$f$ for the
+three pairs:
+\[
+A_0 = f(B,C), \qquad B_0 = f(C,A), \qquad C_0 = f(A,B).
+\]
+The rule~$f$ is required to be compatible with similarities, that is,
+$f\bigl(s(P),s(Q)\bigr) = s\bigl(f(P,Q)\bigr)$ for every similarity~$s$ of the
+plane. We do not require $f(P,Q) = f(Q,P)$, so the order of the pairs is part
+of the definition. The points $A_0$, $B_0$, $C_0$ do not necessarily lie on
+the sides of the triangle; the midpoint of the side is the simplest case.
+
+\paragraph{Convex shapes.}
+Each vertex is associated with a side issued from it, following the cyclic
+order
+\[
+A \mapsto [AC], \qquad B \mapsto [BA], \qquad C \mapsto [CB].
+\]
+At vertex~$A$, with each $\lambda \ge 1$ we associate a convex shape
+$K_A(\lambda)$ which contains $B_0$ in its interior and whose boundary passes
+through~$A'$. The shapes $K_A(\lambda)$ are nested: for $\lambda < \lambda'$,
+$K_A(\lambda)$ is contained in the interior of $K_A(\lambda')$, and their
+boundaries do not intersect. In general, they are not homothetic to one
+another. We proceed in the same way at vertex~$B$, with the shapes
+$K_B(\lambda)$ and the point~$C_0$, and at vertex~$C$, with the shapes
+$K_C(\lambda)$ and the point~$A_0$.
+
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_construction_principle.pdf}{%
+  \includegraphics[width=0.7\textwidth]{fig_construction_principle.pdf}%
+}{%
+  \fbox{\parbox{0.6\textwidth}{\centering\small
+    Figure \texttt{fig\_construction\_principle.pdf} not yet generated.}}%
+}
+\caption{Construction at vertex~$A$ for $\lambda = 1.4$. The triangle $ABC$
+is inscribed in the unit circle; the half-lines $[OA)$, $[OB)$, $[OC)$ are
+dashed. The shape $K_A(1)$ has its boundary passing through~$A$ (here also
+through~$C$); the shape $K_A(1.4)$ has its boundary passing through~$A'$.}
+\label{fig:construction-principle}
+\end{figure}
 \end{inprogress}
+
+\begin{thebibliography}{1}
+\bibitem{kimberling-etc}
+C.~Kimberling, \emph{Encyclopedia of Triangle Centers (ETC)},
+\url{https://faculty.evansville.edu/ck6/encyclopedia/ETC.html}.
+\end{thebibliography}
 
 \end{document}
