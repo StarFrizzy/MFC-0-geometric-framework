@@ -117,20 +117,21 @@ is trivial.
 
 \paragraph{Points associated with pairs of vertices.}
 With each ordered pair of vertices we associate a point of the plane,
-determined by these two vertices alone, by means of the same rule~$f$ for the
-three pairs:
+determined by these two vertices and the centre~$O$ alone, by means of the
+same rule~$f$ for the three pairs:
 \[
-A_0 = f(B,C), \qquad B_0 = f(C,A), \qquad C_0 = f(A,B).
+A_0 = f(B,C,O), \qquad B_0 = f(C,A,O), \qquad C_0 = f(A,B,O).
 \]
 The rule~$f$ is required to be compatible with similarities, that is,
-$f\bigl(s(P),s(Q)\bigr) = s\bigl(f(P,Q)\bigr)$ for every similarity~$s$ of the
-plane. We do not require $f(P,Q) = f(Q,P)$, so the order of the pairs is part
-of the definition. The points $A_0$, $B_0$, $C_0$ do not necessarily lie on
-the sides of the triangle; the midpoint of the side is the simplest case.
+$f\bigl(s(P),s(Q),s(O)\bigr) = s\bigl(f(P,Q,O)\bigr)$ for every
+similarity~$s$ of the plane. We do not require $f(P,Q,O) = f(Q,P,O)$, so the
+order of the pairs is part of the definition. The points $A_0$, $B_0$, $C_0$
+do not necessarily lie on the sides of the triangle; the midpoint of the side
+and the centre~$O$ itself are two simple cases.
 
 \paragraph{Convex shapes.}
 At vertex~$A$, with each $\lambda \ge 1$ we associate a convex shape
-$K_A(\lambda)$ which contains $A_0$ in its interior and whose boundary passes
+$K_A(\lambda)$ whose centre of symmetry is~$A_0$ and whose boundary passes
 through~$A'$; for $\lambda = 1$, this boundary therefore passes through~$A$.
 The shapes $K_A(\lambda)$ are nested: for $\lambda < \lambda'$,
 $K_A(\lambda)$ is contained in the interior of $K_A(\lambda')$, and their
@@ -149,8 +150,9 @@ $K_C(\lambda)$ and the point~$C_0$.
 }
 \caption{Construction at vertex~$A$ for $\lambda = 1.4$. The triangle $ABC$
 is inscribed in the unit circle; the half-lines $[OA)$, $[OB)$, $[OC)$ are
-dashed. The shape $K_A(1)$ contains~$A_0$ and has its boundary passing
-through~$A$; the shape $K_A(1.4)$ has its boundary passing through~$A'$.}
+dashed. The shape $K_A(1)$ has centre of symmetry~$A_0$ and its
+boundary passes through~$A$; the shape $K_A(1.4)$, with the same centre of
+symmetry, has its boundary passing through~$A'$.}
 \label{fig:construction-principle}
 \end{figure}
 \end{inprogress}
