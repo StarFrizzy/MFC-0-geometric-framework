@@ -67,10 +67,11 @@ faire certains calculs et d'obtenir des résultats simples.
 
 \begin{inprogress}
 \paragraph{Formes de triangles.}
-On étudie les triangles à similitude près~: deux triangles qui se déduisent
-l'un de l'autre par une similitude du plan (composée d'une isométrie et d'une
-homothétie) ont la même \emph{forme}. Chaque forme a un représentant inscrit
-dans le cercle de rayon~$1$, unique à isométrie près. On ne considère donc que
+On étudie les triangles à similitude directe près~: deux triangles qui se
+déduisent l'un de l'autre par une similitude directe du plan (composée d'une
+translation, d'une rotation et d'une homothétie, sans réflexion) ont la même
+\emph{forme}. Chaque forme a un représentant inscrit dans le cercle de
+rayon~$1$, unique à rotation près. On ne considère donc que
 des triangles inscrits dans ce cercle.
 
 \paragraph{Centre de la construction.}
@@ -117,7 +118,7 @@ A_0 = f(B,C,O), \qquad B_0 = f(C,A,O), \qquad C_0 = f(A,B,O).
 \]
 On impose à la règle~$f$ d'être compatible avec les similitudes, c'est-à-dire
 $f\bigl(s(P),s(Q),s(O)\bigr) = s\bigl(f(P,Q,O)\bigr)$ pour toute
-similitude~$s$ du plan. On n'impose pas $f(P,Q,O) = f(Q,P,O)$, donc l'ordre
+similitude~$s$ du plan, réflexions comprises. On n'impose pas $f(P,Q,O) = f(Q,P,O)$, donc l'ordre
 des paires fait partie de la définition. Les points $A_0$, $B_0$, $C_0$ ne
 sont pas nécessairement sur les côtés du triangle~; le milieu du côté et le
 centre~$O$ lui-même en sont deux cas simples.
@@ -183,6 +184,15 @@ conserve l'ordre de parcours et ne change pas $\mathcal{F}$, ce qui permet de
 supposer, par exemple, que $[BC]$ est le plus grand côté~; échanger deux
 sommets, au contraire, inverse l'ordre de parcours et change en général la
 valeur de~$\mathcal{F}$.
+
+\paragraph{Sens de parcours.}
+Inverser l'ordre de parcours revient à remplacer le triangle par son image
+par une réflexion~: si $\mathcal{F}_-$ désigne la fonctionnelle obtenue avec
+l'ordre inverse et $\overline{T}$ l'image de~$T$ par une réflexion, alors
+$\mathcal{F}_-(T) = \mathcal{F}(\overline{T})$. Étudier $\mathcal{F}$ sur
+tout le domaine, de part et d'autre des triangles isocèles, donne donc
+aussi~$\mathcal{F}_-$~; les deux fonctionnelles coïncident sur les triangles
+isocèles.
 \end{inprogress}
 
 \clearpage

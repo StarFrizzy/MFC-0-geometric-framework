@@ -91,10 +91,11 @@ faire certains calculs et d'obtenir des résultats simples.
 
 \begin{inprogress}
 \paragraph{Triangle shapes.}
-We study triangles up to similarity: two triangles that are mapped onto one
-another by a similarity of the plane (the composition of an isometry and a
-homothety) have the same \emph{shape}. Each shape has a representative
-inscribed in the circle of radius~$1$, unique up to isometry. We therefore
+We study triangles up to direct similarity: two triangles that are mapped
+onto one another by a direct similarity of the plane (the composition of a
+translation, a rotation and a homothety, without reflection) have the same
+\emph{shape}. Each shape has a representative inscribed in the circle of
+radius~$1$, unique up to rotation. We therefore
 only consider triangles inscribed in this circle.
 
 \paragraph{Centre of the construction.}
@@ -140,7 +141,7 @@ A_0 = f(B,C,O), \qquad B_0 = f(C,A,O), \qquad C_0 = f(A,B,O).
 \]
 The rule~$f$ is required to be compatible with similarities, that is,
 $f\bigl(s(P),s(Q),s(O)\bigr) = s\bigl(f(P,Q,O)\bigr)$ for every
-similarity~$s$ of the plane. We do not require $f(P,Q,O) = f(Q,P,O)$, so the
+similarity~$s$ of the plane, reflections included. We do not require $f(P,Q,O) = f(Q,P,O)$, so the
 order of the pairs is part of the definition. The points $A_0$, $B_0$, $C_0$
 do not necessarily lie on the sides of the triangle; the midpoint of the side
 and the centre~$O$ itself are two simple cases.
@@ -207,6 +208,15 @@ preserves the order of traversal and leaves $\mathcal{F}$ unchanged, which
 allows one to assume, for instance, that $[BC]$ is the longest side;
 exchanging two vertices, on the contrary, reverses the order of traversal
 and changes the value of~$\mathcal{F}$ in general.
+
+\paragraph{Order of traversal.}
+Reversing the order of traversal amounts to replacing the triangle by its
+image under a reflection: if $\mathcal{F}_-$ denotes the functional obtained
+with the reverse order and $\overline{T}$ the image of~$T$ under a
+reflection, then $\mathcal{F}_-(T) = \mathcal{F}(\overline{T})$. Studying
+$\mathcal{F}$ on the whole domain, on both sides of the isosceles triangles,
+therefore also gives~$\mathcal{F}_-$; the two functionals coincide on
+isosceles triangles.
 \end{inprogress}
 
 \clearpage
