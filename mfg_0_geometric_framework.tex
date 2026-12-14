@@ -129,19 +129,15 @@ of the definition. The points $A_0$, $B_0$, $C_0$ do not necessarily lie on
 the sides of the triangle; the midpoint of the side is the simplest case.
 
 \paragraph{Convex shapes.}
-Each vertex is associated with a side issued from it, following the cyclic
-order
-\[
-A \mapsto [AC], \qquad B \mapsto [BA], \qquad C \mapsto [CB].
-\]
 At vertex~$A$, with each $\lambda \ge 1$ we associate a convex shape
-$K_A(\lambda)$ which contains $B_0$ in its interior and whose boundary passes
-through~$A'$. The shapes $K_A(\lambda)$ are nested: for $\lambda < \lambda'$,
+$K_A(\lambda)$ which contains $A_0$ in its interior and whose boundary passes
+through~$A'$; for $\lambda = 1$, this boundary therefore passes through~$A$.
+The shapes $K_A(\lambda)$ are nested: for $\lambda < \lambda'$,
 $K_A(\lambda)$ is contained in the interior of $K_A(\lambda')$, and their
 boundaries do not intersect. In general, they are not homothetic to one
 another. We proceed in the same way at vertex~$B$, with the shapes
-$K_B(\lambda)$ and the point~$C_0$, and at vertex~$C$, with the shapes
-$K_C(\lambda)$ and the point~$A_0$.
+$K_B(\lambda)$ and the point~$B_0$, and at vertex~$C$, with the shapes
+$K_C(\lambda)$ and the point~$C_0$.
 
 \begin{figure}[H]
 \centering
@@ -153,8 +149,8 @@ $K_C(\lambda)$ and the point~$A_0$.
 }
 \caption{Construction at vertex~$A$ for $\lambda = 1.4$. The triangle $ABC$
 is inscribed in the unit circle; the half-lines $[OA)$, $[OB)$, $[OC)$ are
-dashed. The shape $K_A(1)$ has its boundary passing through~$A$ (here also
-through~$C$); the shape $K_A(1.4)$ has its boundary passing through~$A'$.}
+dashed. The shape $K_A(1)$ contains~$A_0$ and has its boundary passing
+through~$A$; the shape $K_A(1.4)$ has its boundary passing through~$A'$.}
 \label{fig:construction-principle}
 \end{figure}
 \end{inprogress}
