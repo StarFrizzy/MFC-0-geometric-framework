@@ -104,7 +104,7 @@ construction est triviale.
 est inscrit dans le cercle unité~; les demi-droites $[OA)$, $[OB)$, $[OC)$
 sont en pointillés. La forme $K_A(1)$ a pour centre de symétrie~$A_0$ et son bord
 passe par~$A$~; le bord de la forme $K_A(1{,}4)$, de même centre de symétrie,
-passe par~$A'$.}
+passe par~$A'$. Notebook~: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/0-geometric-framework/notebooks/fig_construction_principle.ipynb}{ouvrir dans Colab}.}
 \label{fig:construction-principle}
 \end{figure}
 
@@ -134,19 +134,55 @@ sommet~$C$, avec les formes $K_C(\lambda)$ et le point~$C_0$.
 
 \end{inprogress}
 
-\subsection{La construction circulaire}
+\subsection{Fonctionnelle associée à une construction}
 
 \begin{inprogress}
-La construction circulaire est la construction la plus simple et la plus
-triviale de ce cadre. Le centre~$O$ est le centre du cercle circonscrit au
-triangle, la règle~$f$ est $f(P,Q,O) = O$, de sorte que $A_0 = B_0 = C_0 = O$,
-et, pour chaque sommet, $K_A(\lambda) = K_B(\lambda) = K_C(\lambda)$ est le
-disque de centre~$O$ et de rayon~$\lambda$.
+\paragraph{Couronnes.}
+Pour $\lambda \ge 1$, la \emph{couronne} associée au sommet~$A$ est la région
+comprise entre les formes $K_A(1)$ et $K_A(\lambda)$. Ces formes étant
+emboîtées, son aire est
+\[
+\mathcal{C}_A(\lambda) = \operatorname{Aire}\bigl(K_A(\lambda)\bigr)
+                       - \operatorname{Aire}\bigl(K_A(1)\bigr).
+\]
+On définit de même les couronnes $\mathcal{C}_B(\lambda)$ et
+$\mathcal{C}_C(\lambda)$ associées aux sommets~$B$ et~$C$. Pour
+$\lambda > 1$, ces aires sont strictement positives.
 
-\medskip
-\textbf{Prochaine étape.} Rédiger cette construction, la plus simple et la
-plus triviale du cadre. Ce travail permettra de commencer à valider la
-sous-section précédente, sans suffire encore à la valider complètement.
+\paragraph{Aires radiales.}
+Les sommets sont parcourus dans l'ordre $A$, $C$, $B$. À chaque sommet, on
+associe le triangle formé par ce sommet, son image et le sommet suivant dans
+cet ordre, c'est-à-dire les triangles $AA'C$, $BB'A$ et $CC'B$.
+L'\emph{aire radiale} au sommet~$A$ est l'aire du triangle $AA'C$, notée
+$\mathcal{A}_A(\lambda)$. Si $H$ désigne le projeté orthogonal de~$C$ sur la
+droite~$(OA)$, alors
+\[
+\mathcal{A}_A(\lambda) = \tfrac{1}{2}\, AA' \cdot CH
+                       = \tfrac{1}{2}\, (\lambda - 1)\, OA \cdot CH .
+\]
+Les aires radiales $\mathcal{A}_B(\lambda)$ et $\mathcal{A}_C(\lambda)$ sont
+les aires des triangles $BB'A$ et $CC'B$.
+
+\paragraph{La fonctionnelle.}
+Notons $T$ le triangle $ABC$. Pour $\lambda > 1$, la fonctionnelle associée à
+la construction est
+\[
+\mathcal{F}(T,\lambda)
+= \frac{\mathcal{A}_A(\lambda)}{\mathcal{C}_A(\lambda)}
++ \frac{\mathcal{A}_B(\lambda)}{\mathcal{C}_B(\lambda)}
++ \frac{\mathcal{A}_C(\lambda)}{\mathcal{C}_C(\lambda)} .
+\]
+Chaque construction peut en outre multiplier $\mathcal{F}$ par un facteur ne
+dépendant que de~$\lambda$, choisi pour que la fonctionnelle ait un
+comportement non trivial~; pour la construction elliptique, par exemple, ce
+facteur est~$\lambda - 1$.
+
+\paragraph{Réduction du domaine d'étude.}
+Renommer les sommets par une permutation circulaire ($A \to B \to C \to A$)
+conserve l'ordre de parcours et ne change pas $\mathcal{F}$, ce qui permet de
+supposer, par exemple, que $[BC]$ est le plus grand côté~; échanger deux
+sommets, au contraire, inverse l'ordre de parcours et change en général la
+valeur de~$\mathcal{F}$.
 \end{inprogress}
 
 \clearpage

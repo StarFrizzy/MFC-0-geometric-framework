@@ -127,7 +127,7 @@ is trivial.
 is inscribed in the unit circle; the half-lines $[OA)$, $[OB)$, $[OC)$ are
 dashed. The shape $K_A(1)$ has centre of symmetry~$A_0$ and its
 boundary passes through~$A$; the shape $K_A(1.4)$, with the same centre of
-symmetry, has its boundary passing through~$A'$.}
+symmetry, has its boundary passing through~$A'$. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/0-geometric-framework/notebooks/fig_construction_principle.ipynb}{open in Colab}.}
 \label{fig:construction-principle}
 \end{figure}
 
@@ -158,19 +158,55 @@ $K_C(\lambda)$ and the point~$C_0$.
 
 \end{inprogress}
 
-\subsection{The circular construction}
+\subsection{Functional associated with a construction}
 
 \begin{inprogress}
-The circular construction is the simplest and most trivial construction
-within this framework. The centre~$O$ is the circumcentre of the triangle,
-the rule~$f$ is $f(P,Q,O) = O$, so that $A_0 = B_0 = C_0 = O$, and, for every
-vertex, $K_A(\lambda) = K_B(\lambda) = K_C(\lambda)$ is the disc of
-centre~$O$ and radius~$\lambda$.
+\paragraph{Crowns.}
+For $\lambda \ge 1$, the \emph{crown} associated with vertex~$A$ is the
+region lying between the shapes $K_A(1)$ and $K_A(\lambda)$. Since these
+shapes are nested, its area is
+\[
+\mathcal{C}_A(\lambda) = \operatorname{Area}\bigl(K_A(\lambda)\bigr)
+                       - \operatorname{Area}\bigl(K_A(1)\bigr).
+\]
+The crowns $\mathcal{C}_B(\lambda)$ and $\mathcal{C}_C(\lambda)$ associated
+with vertices~$B$ and~$C$ are defined in the same way. For $\lambda > 1$,
+these areas are positive.
 
-\medskip
-\textbf{Prochaine étape.} Rédiger cette construction, la plus simple et la
-plus triviale du cadre. Ce travail permettra de commencer à valider la
-sous-section précédente, sans suffire encore à la valider complètement.
+\paragraph{Radial areas.}
+The vertices are traversed in the order $A$, $C$, $B$. With each vertex we
+associate the triangle formed by this vertex, its image and the next vertex
+in this order, namely the triangles $AA'C$, $BB'A$ and $CC'B$. The
+\emph{radial area} at vertex~$A$ is the area of the triangle $AA'C$, denoted
+$\mathcal{A}_A(\lambda)$. If $H$ denotes the orthogonal projection of~$C$
+onto the line~$(OA)$, then
+\[
+\mathcal{A}_A(\lambda) = \tfrac{1}{2}\, AA' \cdot CH
+                       = \tfrac{1}{2}\, (\lambda - 1)\, OA \cdot CH .
+\]
+The radial areas $\mathcal{A}_B(\lambda)$ and $\mathcal{A}_C(\lambda)$ are
+the areas of the triangles $BB'A$ and $CC'B$.
+
+\paragraph{The functional.}
+Let $T$ denote the triangle $ABC$. For $\lambda > 1$, the functional
+associated with the construction is
+\[
+\mathcal{F}(T,\lambda)
+= \frac{\mathcal{A}_A(\lambda)}{\mathcal{C}_A(\lambda)}
++ \frac{\mathcal{A}_B(\lambda)}{\mathcal{C}_B(\lambda)}
++ \frac{\mathcal{A}_C(\lambda)}{\mathcal{C}_C(\lambda)} .
+\]
+Each construction may further multiply $\mathcal{F}$ by a factor depending
+only on~$\lambda$, chosen so that the functional has a non-trivial
+behaviour; for the elliptic construction, for instance, this factor
+is~$\lambda - 1$.
+
+\paragraph{Reduction of the study domain.}
+Renaming the vertices by a cyclic permutation ($A \to B \to C \to A$)
+preserves the order of traversal and leaves $\mathcal{F}$ unchanged, which
+allows one to assume, for instance, that $[BC]$ is the longest side;
+exchanging two vertices, on the contrary, reverses the order of traversal
+and changes the value of~$\mathcal{F}$ in general.
 \end{inprogress}
 
 \clearpage
