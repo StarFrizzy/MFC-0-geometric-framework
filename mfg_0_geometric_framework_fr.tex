@@ -67,7 +67,7 @@ faire certains calculs et d'obtenir des résultats simples.
 
 \begin{inprogress}
 \paragraph{Formes de triangles.}
-\editnote{Dire exactement par quoi se définit une construction~: la règle qui donne~$O$, la règle~$f$ (ou, pour un triangle fixé, les points $A_0$, $B_0$, $C_0$) et la règle~$K$~; une construction s'applique ensuite à tout triangle et à tout $\lambda\ge1$.}On étudie les triangles à similitude directe près~: deux triangles qui se
+On étudie les triangles à similitude directe près~: deux triangles qui se
 déduisent l'un de l'autre par une similitude directe du plan (composée d'une
 translation, d'une rotation et d'une homothétie, sans réflexion) ont la même
 \emph{forme}. Chaque forme a un représentant inscrit dans le cercle de
@@ -124,14 +124,27 @@ sont pas nécessairement sur les côtés du triangle~; le milieu du côté et le
 centre~$O$ lui-même en sont deux cas simples.
 
 \paragraph{Formes convexes.}
-\editnote{Redéfinir les formes comme une même règle~$K$ appliquée aux trois sommets~: $K_A(\lambda)=K(A;B,C;O,\lambda)$, $K_B(\lambda)=K(B;C,A;O,\lambda)$, $K_C(\lambda)=K(C;A,B;O,\lambda)$ (le bord passe par~$A'$, d'où la dépendance en~$A$, $O$ et~$\lambda$).}Au sommet~$A$, on associe à chaque $\lambda \ge 1$ une forme convexe
-$K_A(\lambda)$ de centre de symétrie~$A_0$, dont le bord passe par~$A'$~; pour
-$\lambda = 1$, ce bord passe donc par~$A$. Les formes $K_A(\lambda)$ sont
-emboîtées~: pour $\lambda < \lambda'$, $K_A(\lambda)$ est contenue dans
-l'intérieur de $K_A(\lambda')$, et leurs bords ne se coupent pas. Elles ne
-sont pas en général homothétiques entre elles. On procède de même au
-sommet~$B$, avec les formes $K_B(\lambda)$ et le point~$B_0$, et au
-sommet~$C$, avec les formes $K_C(\lambda)$ et le point~$C_0$.
+On se donne une règle~$K$ qui associe à un sommet~$X$, aux deux autres
+sommets $Y$, $Z$ pris dans cet ordre, au centre~$O$ et à $\lambda \ge 1$ une
+forme convexe $K_{O,f}(X;Y,Z)(\lambda)$, de centre de symétrie $f(Y,Z,O)$,
+dont le bord passe par $X' = O + \lambda\,(X - O)$. Aux trois sommets sont
+associées les formes
+\[
+K_A(\lambda) = K_{O,f}(A;B,C)(\lambda), \qquad
+K_B(\lambda) = K_{O,f}(B;C,A)(\lambda), \qquad
+K_C(\lambda) = K_{O,f}(C;A,B)(\lambda),
+\]
+de centres de symétrie $A_0$, $B_0$, $C_0$. Pour $\lambda = 1$, le bord de
+$K_A(1)$ passe par~$A$. Pour chaque sommet, les formes sont emboîtées~: pour
+$\lambda < \lambda'$, $K_A(\lambda)$ est contenue dans l'intérieur de
+$K_A(\lambda')$, et leurs bords ne se coupent pas. Elles ne sont pas en
+général homothétiques entre elles.
+
+\paragraph{Définition d'une construction.}
+Une construction est la donnée de la définition du centre~$O$, de la
+règle~$f$ et de la règle~$K$. Elle s'applique à tout triangle et à tout
+$\lambda \ge 1$. Pour une construction fixée, les seules variables sont le
+triangle, déterminé par deux de ses angles, et le paramètre~$\lambda$.
 
 \end{inprogress}
 

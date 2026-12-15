@@ -91,7 +91,7 @@ faire certains calculs et d'obtenir des résultats simples.
 
 \begin{inprogress}
 \paragraph{Triangle shapes.}
-\editnote{Dire exactement par quoi se définit une construction~: la règle qui donne~$O$, la règle~$f$ (ou, pour un triangle fixé, les points $A_0$, $B_0$, $C_0$) et la règle~$K$~; une construction s'applique ensuite à tout triangle et à tout $\lambda\ge1$.}We study triangles up to direct similarity: two triangles that are mapped
+We study triangles up to direct similarity: two triangles that are mapped
 onto one another by a direct similarity of the plane (the composition of a
 translation, a rotation and a homothety, without reflection) have the same
 \emph{shape}. Each shape has a representative inscribed in the circle of
@@ -147,15 +147,27 @@ do not necessarily lie on the sides of the triangle; the midpoint of the side
 and the centre~$O$ itself are two simple cases.
 
 \paragraph{Convex shapes.}
-\editnote{Redéfinir les formes comme une même règle~$K$ appliquée aux trois sommets~: $K_A(\lambda)=K(A;B,C;O,\lambda)$, $K_B(\lambda)=K(B;C,A;O,\lambda)$, $K_C(\lambda)=K(C;A,B;O,\lambda)$ (le bord passe par~$A'$, d'où la dépendance en~$A$, $O$ et~$\lambda$).}At vertex~$A$, with each $\lambda \ge 1$ we associate a convex shape
-$K_A(\lambda)$ whose centre of symmetry is~$A_0$ and whose boundary passes
-through~$A'$; for $\lambda = 1$, this boundary therefore passes through~$A$.
-The shapes $K_A(\lambda)$ are nested: for $\lambda < \lambda'$,
-$K_A(\lambda)$ is contained in the interior of $K_A(\lambda')$, and their
-boundaries do not intersect. In general, they are not homothetic to one
-another. We proceed in the same way at vertex~$B$, with the shapes
-$K_B(\lambda)$ and the point~$B_0$, and at vertex~$C$, with the shapes
-$K_C(\lambda)$ and the point~$C_0$.
+We are given a rule~$K$ which associates with a vertex~$X$, the two other
+vertices $Y$, $Z$ taken in this order, the centre~$O$ and $\lambda \ge 1$ a
+convex shape $K_{O,f}(X;Y,Z)(\lambda)$, whose centre of symmetry is
+$f(Y,Z,O)$ and whose boundary passes through $X' = O + \lambda\,(X - O)$.
+With the three vertices are associated the shapes
+\[
+K_A(\lambda) = K_{O,f}(A;B,C)(\lambda), \qquad
+K_B(\lambda) = K_{O,f}(B;C,A)(\lambda), \qquad
+K_C(\lambda) = K_{O,f}(C;A,B)(\lambda),
+\]
+with centres of symmetry $A_0$, $B_0$, $C_0$. For $\lambda = 1$, the
+boundary of $K_A(1)$ passes through~$A$. For each vertex, the shapes are
+nested: for $\lambda < \lambda'$, $K_A(\lambda)$ is contained in the
+interior of $K_A(\lambda')$, and their boundaries do not intersect. In
+general, they are not homothetic to one another.
+
+\paragraph{Definition of a construction.}
+A construction is given by the definition of the centre~$O$, the rule~$f$
+and the rule~$K$. It applies to every triangle and every $\lambda \ge 1$.
+For a fixed construction, the only variables are the triangle, determined
+by two of its angles, and the parameter~$\lambda$.
 
 \end{inprogress}
 
