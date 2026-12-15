@@ -147,7 +147,6 @@ do not necessarily lie on the sides of the triangle; the midpoint of the side
 and the centre~$O$ itself are two simple cases.
 
 \paragraph{Convex shapes.}
-\editnote{Énoncer la réduction du domaine d'étude et la relation $\mathcal{F}_-(T)=\mathcal{F}(\overline{T})$ sous forme de propositions, avec démonstration (hypothèse~: la règle~$K$ est compatible avec les similitudes, réflexions comprises).}%
 We are given a rule~$K$ which associates with a vertex~$X$, the two other
 vertices $Y$, $Z$ taken in this order, the centre~$O$ and $\lambda \ge 1$ a
 convex shape $K_{O,f}(X;Y,Z)(\lambda)$, whose centre of symmetry is
@@ -251,6 +250,43 @@ only on~$\lambda$, chosen so that the functional has a non-trivial
 behaviour; for the elliptic construction, for instance, this factor
 is~$\lambda - 1$.
 
+\begin{proposition}
+Assume that the definition of the centre~$O$, the rule~$f$ and the rule~$K$
+are compatible with similarities, reflections included. Denote by
+$\mathcal{F}(A,B,C;\lambda)$ the functional of the triangle whose vertices
+are named $A$, $B$, $C$. Then, for every $\lambda > 1$:
+\begin{enumerate}
+\item for every similarity~$s$ of the plane,
+  $\mathcal{F}(sA,sB,sC;\lambda) = \mathcal{F}(A,B,C;\lambda)$;
+\item $\mathcal{F}(B,C,A;\lambda) = \mathcal{F}(A,B,C;\lambda)$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+1. Let $s$ be a similarity of ratio $k > 0$. By compatibility, the centre
+of the triangle $sA\,sB\,sC$ is~$sO$, the associated points are $sA_0$,
+$sB_0$, $sC_0$, and the shapes are $sK_A(\lambda)$, $sK_B(\lambda)$,
+$sK_C(\lambda)$. Since $s$ is affine,
+$s\bigl(O + \lambda\,(A - O)\bigr) = sO + \lambda\,(sA - sO)$: the image
+of~$A'$ is the point associated with~$sA$ in the new construction, and
+similarly for $B'$ and~$C'$. The radial triangles of the new construction
+are therefore the images of $AA'C$, $BB'A$, $CC'B$, and its crowns the
+images of the crowns $\mathcal{C}_A(\lambda)$, $\mathcal{C}_B(\lambda)$,
+$\mathcal{C}_C(\lambda)$. As $s$ multiplies every area by~$k^2$, each of
+the three ratios $\mathcal{A}_A(\lambda)/\mathcal{C}_A(\lambda)$,
+$\mathcal{A}_B(\lambda)/\mathcal{C}_B(\lambda)$,
+$\mathcal{A}_C(\lambda)/\mathcal{C}_C(\lambda)$ is unchanged, and so is
+their sum.
+
+2. The centre~$O$ does not depend on the order of the vertices. With the
+names $(B, C, A)$, the vertex named~$A$ is~$B$, the vertex named~$B$
+is~$C$ and the vertex named~$C$ is~$A$: the radial triangles $AA'C$,
+$BB'A$, $CC'B$ of the new naming are the triangles $BB'A$, $CC'B$, $AA'C$,
+and the shapes $K_{O,f}(B;C,A)$, $K_{O,f}(C;A,B)$, $K_{O,f}(A;B,C)$ are
+$K_B$, $K_C$, $K_A$. The three terms of~$\mathcal{F}$ are only permuted,
+and their sum is unchanged.
+\end{proof}
+
 \paragraph{Reduction of the study domain.}
 A triangle is determined by two of its angles, $A$ and~$B$, the third one
 being $C = \pi - A - B$, together with the order of traversal of its
@@ -262,7 +298,7 @@ The isosceles triangles, on the lines $A = B$, $B = C$ and $C = A$, divide
 $\mathcal{D}$ into six regions, the Weyl chambers~\cite{humphreys}, one for
 each ordering of the angles (Figure~\ref{fig:study-domain}). Renaming the
 vertices by a cyclic permutation ($A \to B \to C \to A$) preserves the order
-of traversal and leaves $\mathcal{F}$ unchanged: each triangle therefore
+of traversal and leaves $\mathcal{F}$ unchanged (point~2 of the proposition): each triangle therefore
 appears three times in~$\mathcal{D}$, with the same value of~$\mathcal{F}$.
 Exchanging two vertices reverses the order of traversal and gives the image
 of the triangle under a reflection, which is another triangle. The study
@@ -288,7 +324,8 @@ black dot is the equilateral triangle. Notebook: \href{https://colab.research.go
 Reversing the order of traversal amounts to replacing the triangle by its
 image under a reflection: if $\mathcal{F}_-$ denotes the functional obtained
 with the reverse order and $\overline{T}$ the image of~$T$ under a
-reflection, then $\mathcal{F}_-(T) = \mathcal{F}(\overline{T})$. Studying
+reflection, then $\mathcal{F}_-(T) = \mathcal{F}(\overline{T})$, by point~1 of the proposition
+applied to a reflection. Studying
 $\mathcal{F}$ on the two chambers of the study domain therefore also
 gives~$\mathcal{F}_-$; the two functionals coincide on isosceles triangles.
 The functionals

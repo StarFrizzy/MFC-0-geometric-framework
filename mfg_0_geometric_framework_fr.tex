@@ -12,6 +12,7 @@ sur les formes de triangles}
 \renewcommand{\abstractname}{Résumé}
 \renewcommand{\refname}{Références}
 \renewcommand{\figurename}{Figure}
+\renewcommand{\proofname}{Démonstration}
 \renewcommand{\mfgwiplabel}{Travail en cours}
 
 \mfgsubtitle{Socle géométrique des fonctionnelles à un paramètre}
@@ -124,7 +125,6 @@ sont pas nécessairement sur les côtés du triangle~; le milieu du côté et le
 centre~$O$ lui-même en sont deux cas simples.
 
 \paragraph{Formes convexes.}
-\editnote{Énoncer la réduction du domaine d'étude et la relation $\mathcal{F}_-(T)=\mathcal{F}(\overline{T})$ sous forme de propositions, avec démonstration (hypothèse~: la règle~$K$ est compatible avec les similitudes, réflexions comprises).}%
 On se donne une règle~$K$ qui associe à un sommet~$X$, aux deux autres
 sommets $Y$, $Z$ pris dans cet ordre, au centre~$O$ et à $\lambda \ge 1$ une
 forme convexe $K_{O,f}(X;Y,Z)(\lambda)$, de centre de symétrie $f(Y,Z,O)$,
@@ -231,6 +231,43 @@ dépendant que de~$\lambda$, choisi pour que la fonctionnelle ait un
 comportement non trivial~; pour la construction elliptique, par exemple, ce
 facteur est~$\lambda - 1$.
 
+\begin{proposition}
+Supposons que la définition du centre~$O$, la règle~$f$ et la règle~$K$
+soient compatibles avec les similitudes, réflexions comprises. Notons
+$\mathcal{F}(A,B,C;\lambda)$ la fonctionnelle du triangle dont les sommets
+sont nommés $A$, $B$, $C$. Alors, pour tout $\lambda > 1$~:
+\begin{enumerate}
+\item pour toute similitude~$s$ du plan,
+  $\mathcal{F}(sA,sB,sC;\lambda) = \mathcal{F}(A,B,C;\lambda)$~;
+\item $\mathcal{F}(B,C,A;\lambda) = \mathcal{F}(A,B,C;\lambda)$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+1. Soit $s$ une similitude de rapport $k > 0$. Par compatibilité, le centre
+du triangle $sA\,sB\,sC$ est~$sO$, les points associés sont $sA_0$, $sB_0$,
+$sC_0$, et les formes sont $sK_A(\lambda)$, $sK_B(\lambda)$, $sK_C(\lambda)$.
+Comme $s$ est affine,
+$s\bigl(O + \lambda\,(A - O)\bigr) = sO + \lambda\,(sA - sO)$~: l'image
+de~$A'$ est le point associé à~$sA$ dans la nouvelle construction, et de
+même pour $B'$ et~$C'$. Les triangles radiaux de la nouvelle construction
+sont donc les images de $AA'C$, $BB'A$, $CC'B$, et ses couronnes les images
+des couronnes $\mathcal{C}_A(\lambda)$, $\mathcal{C}_B(\lambda)$,
+$\mathcal{C}_C(\lambda)$. Comme $s$ multiplie toutes les aires par~$k^2$,
+chacun des trois rapports $\mathcal{A}_A(\lambda)/\mathcal{C}_A(\lambda)$,
+$\mathcal{A}_B(\lambda)/\mathcal{C}_B(\lambda)$,
+$\mathcal{A}_C(\lambda)/\mathcal{C}_C(\lambda)$ est inchangé, donc leur
+somme aussi.
+
+2. Le centre~$O$ ne dépend pas de l'ordre des sommets. Avec les noms
+$(B, C, A)$, le sommet nommé~$A$ est~$B$, le sommet nommé~$B$ est~$C$ et le
+sommet nommé~$C$ est~$A$~: les triangles radiaux $AA'C$, $BB'A$, $CC'B$ de
+la nouvelle numérotation sont les triangles $BB'A$, $CC'B$, $AA'C$, et les
+formes $K_{O,f}(B;C,A)$, $K_{O,f}(C;A,B)$, $K_{O,f}(A;B,C)$ sont $K_B$,
+$K_C$, $K_A$. Les trois termes de~$\mathcal{F}$ sont seulement permutés, et
+leur somme est inchangée.
+\end{proof}
+
 \paragraph{Réduction du domaine d'étude.}
 Un triangle est déterminé par deux de ses angles, $A$ et~$B$, le troisième
 étant $C = \pi - A - B$, et par l'ordre de parcours de ses sommets, qui est
@@ -243,7 +280,7 @@ découpent $\mathcal{D}$ en six régions, les chambres de
 Weyl~\cite{humphreys}, une pour chaque ordre des angles
 (figure~\ref{fig:study-domain}). Renommer les sommets par une permutation
 circulaire ($A \to B \to C \to A$) conserve l'ordre de parcours et ne change
-pas~$\mathcal{F}$~: chaque triangle apparaît donc trois fois
+pas~$\mathcal{F}$ (point~2 de la proposition)~: chaque triangle apparaît donc trois fois
 dans~$\mathcal{D}$, avec la même valeur de~$\mathcal{F}$. Échanger deux
 sommets inverse l'ordre de parcours et donne l'image du triangle par une
 réflexion, qui est un autre triangle. Le domaine d'étude est donc formé de
@@ -269,7 +306,8 @@ point noir est le triangle équilatéral. Notebook~: \href{https://colab.researc
 Inverser l'ordre de parcours revient à remplacer le triangle par son image
 par une réflexion~: si $\mathcal{F}_-$ désigne la fonctionnelle obtenue avec
 l'ordre inverse et $\overline{T}$ l'image de~$T$ par une réflexion, alors
-$\mathcal{F}_-(T) = \mathcal{F}(\overline{T})$. Étudier $\mathcal{F}$ sur
+$\mathcal{F}_-(T) = \mathcal{F}(\overline{T})$, d'après le point~1 de la proposition
+appliqué à une réflexion. Étudier $\mathcal{F}$ sur
 les deux chambres du domaine d'étude donne donc aussi~$\mathcal{F}_-$~; les
 deux fonctionnelles coïncident sur les triangles isocèles. Les fonctionnelles
 \[
