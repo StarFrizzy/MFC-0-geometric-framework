@@ -294,6 +294,40 @@ $A \ge C \ge B$,
 \]
 so that $\mathcal{F}$ is known at all the points of the chamber and at all
 their mirror points.
+
+\begin{qabox}{Which pairs of chambers can serve as study domain for~$\mathcal{F}$?}
+The study domain must contain each triangle once, up to a cyclic renaming of
+its vertices: it consists of one of the three chambers $A \ge B \ge C$,
+$B \ge C \ge A$, $C \ge A \ge B$ and one of the three others. Any two
+adjacent chambers are suitable, which gives six choices
+(Figure~\ref{fig:study-domain-choices}); two opposite chambers are also
+suitable, but they only meet at the equilateral triangle. Up to a cyclic
+renaming of the vertices, the six choices reduce to two types: either one
+angle is the largest (for instance~$A$, the choice made above), or one angle
+is the smallest.
+
+In the domain~$\mathcal{D}$, the acute triangles form the triangle with
+vertices $(\pi/2, 0)$, $(0, \pi/2)$ and $(\pi/2, \pi/2)$, whose sides carry
+the right triangles; the three corners of~$\mathcal{D}$ contain the obtuse
+triangles. With the first type, the obtuse triangles of the study domain
+form a single region, defined by one inequality ($A > \pi/2$ for the choice
+made above); with the second type, they form two regions.
+
+\begin{center}
+\IfFileExists{figures/questions/fig_study_domain_choices.pdf}{%
+  \includegraphics[width=0.95\textwidth]{questions/fig_study_domain_choices.pdf}%
+}{%
+  \fbox{\parbox{0.6\textwidth}{\centering\small
+    Figure \texttt{fig\_study\_domain\_choices.pdf} not yet generated.}}%
+}
+\captionof{figure}{The six pairs of adjacent chambers; the triangles with an obtuse
+angle are hatched. Top row, from left to right: $A$ largest angle, $B$
+smallest angle, $C$ largest angle. Bottom row: $A$ smallest angle, $B$
+largest angle, $C$ smallest angle. The first panel is the study domain chosen
+above. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/0-geometric-framework/notebooks/questions/fig_study_domain_choices.ipynb}{open in Colab}.}
+\label{fig:study-domain-choices}
+\end{center}
+\end{qabox}
 \end{inprogress}
 
 \printeditnotes

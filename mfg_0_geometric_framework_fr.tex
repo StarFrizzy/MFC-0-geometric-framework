@@ -272,6 +272,41 @@ de point miroir~$\overline{P}$ dans la chambre $A \ge C \ge B$,
 \]
 de sorte que $\mathcal{F}$ est connue en tous les points de la chambre et en
 tous leurs points miroirs.
+
+\begin{qabox}{Quels couples de chambres peuvent servir de domaine d'étude pour~$\mathcal{F}$~?}
+Le domaine d'étude doit contenir chaque triangle une fois, à une permutation
+circulaire des noms de ses sommets près~: il est formé de l'une des trois
+chambres $A \ge B \ge C$, $B \ge C \ge A$, $C \ge A \ge B$ et de l'une des
+trois autres. Deux chambres voisines quelconques conviennent, ce qui donne
+six choix (figure~\ref{fig:study-domain-choices})~; deux chambres opposées
+conviennent aussi, mais elles ne se touchent qu'au triangle équilatéral. À
+une permutation circulaire des noms des sommets près, les six choix se
+ramènent à deux types~: soit un angle est le plus grand (par exemple~$A$, le
+choix fait plus haut), soit un angle est le plus petit.
+
+Dans le domaine~$\mathcal{D}$, les triangles acutangles forment le triangle
+de sommets $(\pi/2, 0)$, $(0, \pi/2)$ et $(\pi/2, \pi/2)$, dont les côtés
+portent les triangles rectangles~; les trois coins de~$\mathcal{D}$
+contiennent les triangles obtusangles. Avec le premier type, les triangles
+obtusangles du domaine d'étude forment une seule région, définie par une seule
+inégalité ($A > \pi/2$ pour le choix fait plus haut)~; avec le second type,
+ils forment deux régions.
+
+\begin{center}
+\IfFileExists{figures/questions/fig_study_domain_choices.pdf}{%
+  \includegraphics[width=0.95\textwidth]{questions/fig_study_domain_choices.pdf}%
+}{%
+  \fbox{\parbox{0.6\textwidth}{\centering\small
+    Figure \texttt{fig\_study\_domain\_choices.pdf} pas encore générée.}}%
+}
+\captionof{figure}{Les six couples de chambres voisines~; les triangles ayant un
+angle obtus sont hachurés. En haut, de gauche à droite~: $A$ plus grand
+angle, $B$ plus petit angle, $C$ plus grand angle. En bas~: $A$ plus petit
+angle, $B$ plus grand angle, $C$ plus petit angle. La première case est le
+domaine d'étude choisi plus haut. Notebook~: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/0-geometric-framework/notebooks/questions/fig_study_domain_choices.ipynb}{ouvrir dans Colab}.}
+\label{fig:study-domain-choices}
+\end{center}
+\end{qabox}
 \end{inprogress}
 
 \printeditnotes
