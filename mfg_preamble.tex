@@ -63,6 +63,50 @@
   \marginpar{\raggedleft\hspace{0pt}\scriptsize\bfseries\sffamily\color{mfgwip}\mfgwiplabel}%
 }{\cbend}
 
+% ---------- Question boxes ----------
+% Questions a careful reader may ask, answered in a box that stands apart
+% from the main text. Usage:
+%     \begin{qabox}{Does ... ?}
+%       answer
+%     \end{qabox}
+\usepackage{tcolorbox}
+\tcbuselibrary{skins, breakable}
+\usepackage{capt-of}   % \captionof{figure}{...} inside a box
+\definecolor{mfgqa}{RGB}{40,90,150}
+\newcommand{\mfgqalabel}{Question}
+\newtcolorbox{qabox}[1]{
+  enhanced, breakable,
+  colback=mfgqa!5, colframe=mfgqa!70, boxrule=0.6pt, arc=2pt,
+  left=8pt, right=8pt, top=6pt, bottom=6pt,
+  colbacktitle=mfgqa!80, coltitle=white,
+  fonttitle=\small\bfseries\sffamily,
+  title={\mfgqalabel. #1}
+}
+
+% ---------- Editorial notes (temporary, for the author) ----------
+% \editnote{text} puts a numbered red mark in the right margin, at the point
+% to be revised, and records the text; \printeditnotes lists the notes in a
+% section "Notes d'édition" (nothing is printed when there is no note).
+\usepackage{marginnote}
+\newcounter{mfgeditnote}
+\definecolor{mfgerr}{RGB}{200,30,30}
+\makeatletter
+\newcommand{\mfg@editnotes}{}
+\newcommand{\mfg@noteitem}[2]{\item[\textcolor{mfgerr}{\textbf{#1.}}] #2}
+\newcommand{\editnote}[1]{%
+  \leavevmode\stepcounter{mfgeditnote}%
+  {\normalmarginpar\marginnote{\colorbox{mfgerr}{\color{white}\scriptsize
+      \bfseries\sffamily\,!\,\arabic{mfgeditnote}\,}}}%
+  \expandafter\g@addto@macro\expandafter\mfg@editnotes\expandafter{%
+    \expandafter\mfg@noteitem\expandafter{\the\value{mfgeditnote}}{#1}}%
+}
+\newcommand{\printeditnotes}{%
+  \ifnum\value{mfgeditnote}>0
+    \section*{Notes d'édition}
+    \begin{description}\mfg@editnotes\end{description}
+  \fi}
+\makeatother
+
 % ---------- Title ----------
 % Common title of the series; each document sets only its own subtitle:
 %     \mfgsubtitle{Basics}

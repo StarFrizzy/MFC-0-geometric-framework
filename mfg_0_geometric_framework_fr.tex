@@ -67,7 +67,7 @@ faire certains calculs et d'obtenir des résultats simples.
 
 \begin{inprogress}
 \paragraph{Formes de triangles.}
-On étudie les triangles à similitude directe près~: deux triangles qui se
+\editnote{Dire exactement par quoi se définit une construction~: la règle qui donne~$O$, la règle~$f$ (ou, pour un triangle fixé, les points $A_0$, $B_0$, $C_0$) et la règle~$K$~; une construction s'applique ensuite à tout triangle et à tout $\lambda\ge1$.}On étudie les triangles à similitude directe près~: deux triangles qui se
 déduisent l'un de l'autre par une similitude directe du plan (composée d'une
 translation, d'une rotation et d'une homothétie, sans réflexion) ont la même
 \emph{forme}. Chaque forme a un représentant inscrit dans le cercle de
@@ -124,7 +124,7 @@ sont pas nécessairement sur les côtés du triangle~; le milieu du côté et le
 centre~$O$ lui-même en sont deux cas simples.
 
 \paragraph{Formes convexes.}
-Au sommet~$A$, on associe à chaque $\lambda \ge 1$ une forme convexe
+\editnote{Redéfinir les formes comme une même règle~$K$ appliquée aux trois sommets~: $K_A(\lambda)=K(A;B,C;O,\lambda)$, $K_B(\lambda)=K(B;C,A;O,\lambda)$, $K_C(\lambda)=K(C;A,B;O,\lambda)$ (le bord passe par~$A'$, d'où la dépendance en~$A$, $O$ et~$\lambda$).}Au sommet~$A$, on associe à chaque $\lambda \ge 1$ une forme convexe
 $K_A(\lambda)$ de centre de symétrie~$A_0$, dont le bord passe par~$A'$~; pour
 $\lambda = 1$, ce bord passe donc par~$A$. Les formes $K_A(\lambda)$ sont
 emboîtées~: pour $\lambda < \lambda'$, $K_A(\lambda)$ est contenue dans
@@ -163,6 +163,43 @@ droite~$(OA)$, alors
 \]
 Les aires radiales $\mathcal{A}_B(\lambda)$ et $\mathcal{A}_C(\lambda)$ sont
 les aires des triangles $BB'A$ et $CC'B$.
+
+\begin{qabox}{La position du centre~$O$ change-t-elle la construction~?}
+La définition d'une construction ne dépend pas de la position du centre~$O$,
+à l'intérieur ou à l'extérieur du triangle~: l'homothétie de centre~$O$, les
+points $A'$, $B'$, $C'$ et les aires radiales sont définis dans tous les cas.
+Comme $\mathcal{A}_A(\lambda) = \tfrac{1}{2}\,(\lambda - 1)\, OA \cdot CH$, où
+$H$ est le projeté orthogonal de~$C$ sur la droite~$(OA)$, l'aire radiale au
+sommet~$A$ s'annule exactement lorsque $O$ est sur la droite~$(AC)$.
+
+Lorsque $O$ est le centre du cercle circonscrit, $O$ est intérieur au
+triangle si et seulement si le triangle est acutangle, et $O$ est sur la
+droite~$(AC)$ si et seulement si l'angle en~$B$ est droit. Pour d'autres
+centres~\cite{kimberling-etc}, ces propriétés sont indépendantes~: le centre de
+gravité est toujours intérieur au triangle, tandis que le point de
+de Longchamps, symétrique de l'orthocentre par rapport au centre du cercle
+circonscrit, est extérieur à certains triangles acutangles. La
+figure~\ref{fig:centre-position} montre les quatre combinaisons.
+
+\begin{center}
+\IfFileExists{figures/questions/fig_centre_position.pdf}{%
+  \includegraphics[width=0.55\textwidth]{questions/fig_centre_position.pdf}%
+}{%
+  \fbox{\parbox{0.6\textwidth}{\centering\small
+    Figure \texttt{fig\_centre\_position.pdf} pas encore générée.}}%
+}
+\captionof{figure}{Les quatre combinaisons pour $\lambda = 1{,}4$~; les triangles
+radiaux $AA'C$, $BB'A$ et $CC'B$ sont colorés. En haut à gauche~: triangle
+acutangle d'angles $(70^\circ, 60^\circ, 50^\circ)$, $O$ centre du cercle
+circonscrit (intérieur). En haut à droite~: triangle obtusangle
+$(30^\circ, 120^\circ, 30^\circ)$, $O$ centre du cercle circonscrit
+(extérieur). En bas à gauche~: le même triangle obtusangle, $O$ centre de
+gravité (intérieur). En bas à droite~: triangle acutangle
+$(80^\circ, 60^\circ, 40^\circ)$, $O$ point de de Longchamps (extérieur).
+Notebook~: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/0-geometric-framework/notebooks/questions/fig_centre_position.ipynb}{ouvrir dans Colab}.}
+\label{fig:centre-position}
+\end{center}
+\end{qabox}
 
 \paragraph{La fonctionnelle.}
 Notons $T$ le triangle $ABC$. Pour $\lambda > 1$, la fonctionnelle associée à
@@ -236,6 +273,8 @@ de point miroir~$\overline{P}$ dans la chambre $A \ge C \ge B$,
 de sorte que $\mathcal{F}$ est connue en tous les points de la chambre et en
 tous leurs points miroirs.
 \end{inprogress}
+
+\printeditnotes
 
 \clearpage
 \begin{thebibliography}{9}

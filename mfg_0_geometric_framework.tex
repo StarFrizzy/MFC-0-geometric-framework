@@ -91,7 +91,7 @@ faire certains calculs et d'obtenir des résultats simples.
 
 \begin{inprogress}
 \paragraph{Triangle shapes.}
-We study triangles up to direct similarity: two triangles that are mapped
+\editnote{Dire exactement par quoi se définit une construction~: la règle qui donne~$O$, la règle~$f$ (ou, pour un triangle fixé, les points $A_0$, $B_0$, $C_0$) et la règle~$K$~; une construction s'applique ensuite à tout triangle et à tout $\lambda\ge1$.}We study triangles up to direct similarity: two triangles that are mapped
 onto one another by a direct similarity of the plane (the composition of a
 translation, a rotation and a homothety, without reflection) have the same
 \emph{shape}. Each shape has a representative inscribed in the circle of
@@ -147,7 +147,7 @@ do not necessarily lie on the sides of the triangle; the midpoint of the side
 and the centre~$O$ itself are two simple cases.
 
 \paragraph{Convex shapes.}
-At vertex~$A$, with each $\lambda \ge 1$ we associate a convex shape
+\editnote{Redéfinir les formes comme une même règle~$K$ appliquée aux trois sommets~: $K_A(\lambda)=K(A;B,C;O,\lambda)$, $K_B(\lambda)=K(B;C,A;O,\lambda)$, $K_C(\lambda)=K(C;A,B;O,\lambda)$ (le bord passe par~$A'$, d'où la dépendance en~$A$, $O$ et~$\lambda$).}At vertex~$A$, with each $\lambda \ge 1$ we associate a convex shape
 $K_A(\lambda)$ whose centre of symmetry is~$A_0$ and whose boundary passes
 through~$A'$; for $\lambda = 1$, this boundary therefore passes through~$A$.
 The shapes $K_A(\lambda)$ are nested: for $\lambda < \lambda'$,
@@ -187,6 +187,40 @@ onto the line~$(OA)$, then
 \]
 The radial areas $\mathcal{A}_B(\lambda)$ and $\mathcal{A}_C(\lambda)$ are
 the areas of the triangles $BB'A$ and $CC'B$.
+
+\begin{qabox}{Does the position of the centre~$O$ change the construction?}
+The definition of a construction does not depend on whether the centre~$O$
+lies inside or outside the triangle: the homothety of centre~$O$, the points
+$A'$, $B'$, $C'$ and the radial areas are defined in all cases. Since
+$\mathcal{A}_A(\lambda) = \tfrac{1}{2}\,(\lambda - 1)\, OA \cdot CH$, where
+$H$ is the orthogonal projection of~$C$ onto the line~$(OA)$, the radial
+area at vertex~$A$ vanishes exactly when $O$ lies on the line~$(AC)$.
+
+When $O$ is the circumcentre, $O$ lies inside the triangle if and only if
+the triangle is acute, and $O$ lies on the line~$(AC)$ if and only if the
+angle at~$B$ is a right angle. For other centres~\cite{kimberling-etc},
+these properties are independent: the centroid always lies inside the
+triangle, whereas the de Longchamps point, reflection of the orthocentre in
+the circumcentre, lies outside some acute triangles.
+Figure~\ref{fig:centre-position} shows the four combinations.
+
+\begin{center}
+\IfFileExists{figures/questions/fig_centre_position.pdf}{%
+  \includegraphics[width=0.55\textwidth]{questions/fig_centre_position.pdf}%
+}{%
+  \fbox{\parbox{0.6\textwidth}{\centering\small
+    Figure \texttt{fig\_centre\_position.pdf} not yet generated.}}%
+}
+\captionof{figure}{The four combinations for $\lambda = 1.4$; the radial triangles
+$AA'C$, $BB'A$ and $CC'B$ are shaded. Top left: acute triangle with angles
+$(70^\circ, 60^\circ, 50^\circ)$, $O$ the circumcentre (inside). Top right:
+obtuse triangle $(30^\circ, 120^\circ, 30^\circ)$, $O$ the circumcentre
+(outside). Bottom left: the same obtuse triangle, $O$ the centroid (inside).
+Bottom right: acute triangle $(80^\circ, 60^\circ, 40^\circ)$, $O$ the
+de Longchamps point (outside). Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/0-geometric-framework/notebooks/questions/fig_centre_position.ipynb}{open in Colab}.}
+\label{fig:centre-position}
+\end{center}
+\end{qabox}
 
 \paragraph{The functional.}
 Let $T$ denote the triangle $ABC$. For $\lambda > 1$, the functional
@@ -261,6 +295,8 @@ $A \ge C \ge B$,
 so that $\mathcal{F}$ is known at all the points of the chamber and at all
 their mirror points.
 \end{inprogress}
+
+\printeditnotes
 
 \clearpage
 \begin{thebibliography}{9}
