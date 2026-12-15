@@ -229,6 +229,40 @@ dépendant que de~$\lambda$, choisi pour que la fonctionnelle ait un
 comportement non trivial~; pour la construction elliptique, par exemple, ce
 facteur est~$\lambda - 1$.
 
+\begin{qabox}{Pourquoi la règle~$K$ doit-elle être compatible avec les similitudes~?}
+Sinon, la valeur de~$\mathcal{F}$ peut dépendre de la position du triangle
+dans le plan, et non du seul triangle. Considérons la règle qui prend le carré
+aux côtés parallèles aux axes de coordonnées, centré en~$X_0$, dont le bord
+passe par~$X'$~: avec $X' - X_0 = (u, v)$, c'est le carré
+$\{P \mid \|P - X_0\|_\infty \le r\}$, où $r = \max(|u|, |v|)$, d'aire~$4r^2$.
+C'est une forme convexe de centre de symétrie~$X_0$ dont le bord passe
+par~$X'$. Avec $X_0$ à l'origine et $X' = (1, 0)$, le carré~$K$ a pour
+aire~$4$. Après une rotation~$\rho$ de~$45^\circ$ autour de~$X_0$, la règle
+donne le carré~$K_\rho$ passant par
+$\rho(X') = (\tfrac{\sqrt{2}}{2}, \tfrac{\sqrt{2}}{2})$, toujours parallèle
+aux axes, d'aire~$2$, alors que le carré tourné~$\rho(K)$ a pour aire~$4$
+(figure~\ref{fig:rule-not-equivariant}). Les couronnes, donc~$\mathcal{F}$,
+changent alors que le triangle est le même à une rotation près. Une règle qui
+n'utilise que des directions liées au triangle, comme celle d'un côté, n'a pas
+ce défaut.
+
+\begin{center}
+\IfFileExists{figures/questions/fig_rule_not_equivariant.pdf}{%
+  \includegraphics[width=0.7\textwidth]{questions/fig_rule_not_equivariant.pdf}%
+}{%
+  \fbox{\parbox{0.6\textwidth}{\centering\small
+    Figure \texttt{fig\_rule\_not\_equivariant.pdf} pas encore générée.}}%
+}
+\captionof{figure}{Une règle~$K$ non compatible avec les rotations. À gauche~: le
+carré~$K$, parallèle aux axes, passant par $X' = (1, 0)$ (aire~$4$). À
+droite~: après une rotation~$\rho$ de~$45^\circ$, la règle donne le
+carré~$K_\rho$ passant par~$\rho(X')$ (aire~$2$, en trait plein), alors que le
+carré tourné~$\rho(K)$ (en pointillés) a pour aire~$4$. Notebook~:
+\href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/0-geometric-framework/notebooks/questions/fig_rule_not_equivariant.ipynb}{ouvrir dans Colab}.}
+\label{fig:rule-not-equivariant}
+\end{center}
+\end{qabox}
+
 \paragraph{Réduction du domaine d'étude.}
 Un triangle est déterminé par deux de ses angles, $A$ et~$B$, le troisième
 étant $C = \pi - A - B$, et par l'ordre de parcours de ses sommets, qui est

@@ -249,6 +249,39 @@ only on~$\lambda$, chosen so that the functional has a non-trivial
 behaviour; for the elliptic construction, for instance, this factor
 is~$\lambda - 1$.
 
+\begin{qabox}{Why must the rule~$K$ be compatible with similarities?}
+Otherwise the value of~$\mathcal{F}$ may depend on the position of the
+triangle in the plane, and not only on the triangle. Consider the rule which
+takes the square with sides parallel to the coordinate axes, centred
+at~$X_0$, whose boundary passes through~$X'$: with $X' - X_0 = (u, v)$, it is
+the square $\{P \mid \|P - X_0\|_\infty \le r\}$, where $r = \max(|u|, |v|)$,
+of area~$4r^2$. It is a convex shape with centre of symmetry~$X_0$ whose
+boundary passes through~$X'$. With $X_0$ at the origin and $X' = (1, 0)$,
+the square~$K$ has area~$4$. After a rotation~$\rho$ of~$45^\circ$ about
+$X_0$, the rule gives the square~$K_\rho$ through
+$\rho(X') = (\tfrac{\sqrt{2}}{2}, \tfrac{\sqrt{2}}{2})$, still parallel to
+the axes, of area~$2$, whereas the rotated square~$\rho(K)$ has area~$4$
+(Figure~\ref{fig:rule-not-equivariant}). The crowns, hence~$\mathcal{F}$,
+then change although the triangle is the same up to a rotation. A rule that
+only uses directions attached to the triangle, such as that of a side, does
+not have this defect.
+
+\begin{center}
+\IfFileExists{figures/questions/fig_rule_not_equivariant.pdf}{%
+  \includegraphics[width=0.7\textwidth]{questions/fig_rule_not_equivariant.pdf}%
+}{%
+  \fbox{\parbox{0.6\textwidth}{\centering\small
+    Figure \texttt{fig\_rule\_not\_equivariant.pdf} not yet generated.}}%
+}
+\captionof{figure}{A rule~$K$ which is not compatible with rotations. Left: the
+square~$K$, parallel to the axes, through $X' = (1, 0)$ (area~$4$). Right:
+after a rotation~$\rho$ of~$45^\circ$, the rule gives the square~$K_\rho$
+through~$\rho(X')$ (area~$2$, solid), whereas the rotated square~$\rho(K)$
+(dashed) has area~$4$. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/0-geometric-framework/notebooks/questions/fig_rule_not_equivariant.ipynb}{open in Colab}.}
+\label{fig:rule-not-equivariant}
+\end{center}
+\end{qabox}
+
 \paragraph{Reduction of the study domain.}
 A triangle is determined by two of its angles, $A$ and~$B$, the third one
 being $C = \pi - A - B$, together with the order of traversal of its
