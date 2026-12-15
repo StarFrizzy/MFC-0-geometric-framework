@@ -147,7 +147,7 @@ do not necessarily lie on the sides of the triangle; the midpoint of the side
 and the centre~$O$ itself are two simple cases.
 
 \paragraph{Convex shapes.}
-\editnote{Imposer à la règle~$K$ d'être compatible avec les similitudes, réflexions comprises~: $K_{s(O),f}(s(X);s(Y),s(Z))(\lambda)=s(K_{O,f}(X;Y,Z)(\lambda))$ pour toute similitude~$s$. Hypothèse nécessaire à la réduction du domaine d'étude et à la relation $\mathcal{F}_-(T)=\mathcal{F}(\overline{T})$~; énoncer ensuite ces deux résultats sous forme de proposition, avec démonstration.}%
+\editnote{Énoncer la réduction du domaine d'étude et la relation $\mathcal{F}_-(T)=\mathcal{F}(\overline{T})$ sous forme de propositions, avec démonstration (hypothèse~: la règle~$K$ est compatible avec les similitudes, réflexions comprises).}%
 We are given a rule~$K$ which associates with a vertex~$X$, the two other
 vertices $Y$, $Z$ taken in this order, the centre~$O$ and $\lambda \ge 1$ a
 convex shape $K_{O,f}(X;Y,Z)(\lambda)$, whose centre of symmetry is
@@ -162,7 +162,9 @@ with centres of symmetry $A_0$, $B_0$, $C_0$. For $\lambda = 1$, the
 boundary of $K_A(1)$ passes through~$A$. For each vertex, the shapes are
 nested: for $\lambda < \lambda'$, $K_A(\lambda)$ is contained in the
 interior of $K_A(\lambda')$, and their boundaries do not intersect. In
-general, they are not homothetic to one another.
+general, they are not homothetic to one another. The rule~$K$ is defined
+only from points, lines and angles determined by the triangle; it is
+therefore compatible with similarities.
 
 \paragraph{Definition of a construction.}
 A construction is given by the definition of the centre~$O$, the rule~$f$
@@ -248,39 +250,6 @@ Each construction may further multiply $\mathcal{F}$ by a factor depending
 only on~$\lambda$, chosen so that the functional has a non-trivial
 behaviour; for the elliptic construction, for instance, this factor
 is~$\lambda - 1$.
-
-\begin{qabox}{Why must the rule~$K$ be compatible with similarities?}
-Otherwise the value of~$\mathcal{F}$ may depend on the position of the
-triangle in the plane, and not only on the triangle. Consider the rule which
-takes the square with sides parallel to the coordinate axes, centred
-at~$X_0$, whose boundary passes through~$X'$: with $X' - X_0 = (u, v)$, it is
-the square $\{P \mid \|P - X_0\|_\infty \le r\}$, where $r = \max(|u|, |v|)$,
-of area~$4r^2$. It is a convex shape with centre of symmetry~$X_0$ whose
-boundary passes through~$X'$. With $X_0$ at the origin and $X' = (1, 0)$,
-the square~$K$ has area~$4$. After a rotation~$\rho$ of~$45^\circ$ about
-$X_0$, the rule gives the square~$K_\rho$ through
-$\rho(X') = (\tfrac{\sqrt{2}}{2}, \tfrac{\sqrt{2}}{2})$, still parallel to
-the axes, of area~$2$, whereas the rotated square~$\rho(K)$ has area~$4$
-(Figure~\ref{fig:rule-not-equivariant}). The crowns, hence~$\mathcal{F}$,
-then change although the triangle is the same up to a rotation. A rule that
-only uses directions attached to the triangle, such as that of a side, does
-not have this defect.
-
-\begin{center}
-\IfFileExists{figures/questions/fig_rule_not_equivariant.pdf}{%
-  \includegraphics[width=0.7\textwidth]{questions/fig_rule_not_equivariant.pdf}%
-}{%
-  \fbox{\parbox{0.6\textwidth}{\centering\small
-    Figure \texttt{fig\_rule\_not\_equivariant.pdf} not yet generated.}}%
-}
-\captionof{figure}{A rule~$K$ which is not compatible with rotations. Left: the
-square~$K$, parallel to the axes, through $X' = (1, 0)$ (area~$4$). Right:
-after a rotation~$\rho$ of~$45^\circ$, the rule gives the square~$K_\rho$
-through~$\rho(X')$ (area~$2$, solid), whereas the rotated square~$\rho(K)$
-(dashed) has area~$4$. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/0-geometric-framework/notebooks/questions/fig_rule_not_equivariant.ipynb}{open in Colab}.}
-\label{fig:rule-not-equivariant}
-\end{center}
-\end{qabox}
 
 \paragraph{Reduction of the study domain.}
 A triangle is determined by two of its angles, $A$ and~$B$, the third one
