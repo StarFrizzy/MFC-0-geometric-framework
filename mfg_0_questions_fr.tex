@@ -1,6 +1,6 @@
 % ==========================================================
-% Version française de « Advanced Concepts » (document 0).
-% La version de référence est mfg_0_advanced.tex (anglais).
+% Version française de « Questions and Answers » (document 0).
+% La version de référence est mfg_0_questions.tex (anglais).
 % ==========================================================
 \documentclass[10pt]{article}
 \input{mfg_preamble}
@@ -13,15 +13,22 @@ sur les formes de triangles}
 \renewcommand{\figurename}{Figure}
 \renewcommand{\mfgwiplabel}{Travail en cours}
 
-\mfgsubtitle{Compléments avancés}
+\mfgsubtitle{Questions et réponses}
 
 \begin{document}
 
 \maketitle
 
-\section{Position du centre \texorpdfstring{$O$}{O}}
+\section{La position du centre \texorpdfstring{$O$}{O} change-t-elle la construction~?}
 
 \begin{inprogress}
+\paragraph{Où la question se pose.}
+Document~0, section~1.1, \emph{Principe général d'une construction},
+paragraphe \emph{Centre de la construction}~; section~1.2,
+\emph{Fonctionnelle associée à une construction}, paragraphe
+\emph{Aires radiales}.
+
+\paragraph{Réponse.}
 La définition d'une construction ne dépend pas de la position du centre~$O$,
 à l'intérieur ou à l'extérieur du triangle~: l'homothétie de centre~$O$, les
 points $A'$, $B'$, $C'$ et les aires radiales sont définis dans tous les cas.
@@ -40,8 +47,8 @@ figure~\ref{fig:centre-position} montre les quatre combinaisons.
 
 \begin{figure}[H]
 \centering
-\IfFileExists{figures/advanced/fig_centre_position.pdf}{%
-  \includegraphics[width=0.62\textwidth]{advanced/fig_centre_position.pdf}%
+\IfFileExists{figures/questions/fig_centre_position.pdf}{%
+  \includegraphics[width=0.55\textwidth]{questions/fig_centre_position.pdf}%
 }{%
   \fbox{\parbox{0.6\textwidth}{\centering\small
     Figure \texttt{fig\_centre\_position.pdf} pas encore générée.}}%
@@ -54,7 +61,7 @@ $(30^\circ, 120^\circ, 30^\circ)$, $O$ centre du cercle circonscrit
 (extérieur). En bas à gauche~: le même triangle obtusangle, $O$ centre de
 gravité (intérieur). En bas à droite~: triangle acutangle
 $(80^\circ, 60^\circ, 40^\circ)$, $O$ point de de Longchamps (extérieur).
-Notebook~: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/0-geometric-framework/notebooks/advanced/fig_centre_position.ipynb}{ouvrir dans Colab}.}
+Notebook~: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/0-geometric-framework/notebooks/questions/fig_centre_position.ipynb}{ouvrir dans Colab}.}
 \label{fig:centre-position}
 \end{figure}
 \end{inprogress}
