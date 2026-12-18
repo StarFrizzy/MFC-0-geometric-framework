@@ -95,13 +95,23 @@
 \makeatletter
 \newcommand{\mfg@editnotes}{}
 \newcommand{\mfg@noteitem}[2]{\item[\textcolor{mfgerr}{\textbf{#1.}}] #2}
-\newcommand{\editnote}[1]{%
-  \leavevmode\stepcounter{mfgeditnote}%
+% \editnote[key]{text} also records the number of the note under `key';
+% \editnoteagain{key} puts the same numbered mark at a second place, without
+% adding a new note to the list.
+\newcommand{\mfg@editmark}[1]{%
   {\reversemarginpar\marginnote{\colorbox{mfgerr}{\color{white}\scriptsize
-      \bfseries\sffamily\,!\,\arabic{mfgeditnote}\,}}}%
+      \bfseries\sffamily\,!\,#1\,}}}}
+\newcommand{\editnote}[2][]{%
+  \leavevmode\stepcounter{mfgeditnote}%
+  \mfg@editmark{\arabic{mfgeditnote}}%
+  \if\relax\detokenize{#1}\relax\else
+    \expandafter\xdef\csname mfg@note@#1\endcsname{\arabic{mfgeditnote}}%
+  \fi
   \expandafter\g@addto@macro\expandafter\mfg@editnotes\expandafter{%
-    \expandafter\mfg@noteitem\expandafter{\the\value{mfgeditnote}}{#1}}%
+    \expandafter\mfg@noteitem\expandafter{\the\value{mfgeditnote}}{#2}}%
 }
+\newcommand{\editnoteagain}[1]{%
+  \leavevmode\mfg@editmark{\csname mfg@note@#1\endcsname}}
 \newcommand{\printeditnotes}{%
   \ifnum\value{mfgeditnote}>0
     \clearpage\section*{Notes d'édition}
