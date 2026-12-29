@@ -5,6 +5,8 @@
 % ==========================================================
 \documentclass[10pt]{article}
 \input{mfc_preamble}
+\theoremstyle{definition}
+\newtheorem*{mfgdef}{Définition}
 
 % ---------- Adaptations françaises (sans babel) ----------
 \renewcommand{\mfgtitle}{Une famille de fonctionnelles à un paramètre\\
@@ -157,7 +159,8 @@ triangle, déterminé par deux de ses angles, et le paramètre~$\lambda$.
 Cette section contiendra aussi des contre-exemples.\editnote{Contre-exemples à rédiger~: des objets qui ne sont pas des constructions au sens de la section~1.}
 Cette section définit cinq constructions~: les constructions circulaire et
 elliptique, puis trois autres constructions, qui servent d'exemples pour le
-théorème asymptotique du document~4.\editnote{À décider~: ajouter ou non une septième construction, les ellipses orientées par $(OA)$ de forme fixe (rapport des axes constant).}
+théorème asymptotique du document~4, et enfin une famille de constructions qui
+contient la dernière d'entre elles.\editnote{À décider~: ajouter ou non une septième construction, les ellipses orientées par $(OA)$ de forme fixe (rapport des axes constant).}
 
 Dans toute cette section, on prend $O$ comme origine, de sorte que
 $\lvert A\rvert=\lvert B\rvert=\lvert C\rvert=1$. Sauf pour la construction
@@ -323,6 +326,27 @@ $s(\lambda)=c_1+\lambda+\lvert c_2\rvert$ est croissant, et les carrés sont
 emboîtés pour tout triangle.
 
 \clearpage
+
+\subsection{Constructions par un convexe \texorpdfstring{$K_0$}{K0} orientées par \texorpdfstring{$(OX)$}{(OX)}}
+
+\begin{mfgdef}
+\editnote{Définition à revoir avec l'auteur~: la jauge~$g$ de~$K_0$ a été introduite sans discussion préalable~; à expliquer ou à réécrire, éventuellement sans la jauge.}
+Soit $K_0$ un convexe compact d'intérieur non vide, symétrique par rapport à
+l'origine et par rapport à une droite $\mathbb{R}e$, où $e$ est un vecteur
+unitaire situé sur le bord de~$K_0$~; soit $g$ sa jauge,
+$g(z)=\inf\{t>0\mid z\in tK_0\}$. Étant donnée une règle~$f$, la
+\emph{construction par $K_0$ orientée par $(OX)$} est définie, pour un
+sommet~$X$ suivi de $Y$ et~$Z$, par
+\[
+K_X(\lambda)=X_0+r_X(\lambda)\,\rho_X(K_0),\qquad
+X_0=f(Y,Z,O),\qquad r_X(\lambda)=g\bigl(\rho_X^{-1}(X'-X_0)\bigr),
+\]
+où $\rho_X$ est la rotation qui envoie $e$ sur $X-O$~; on suppose ces formes
+emboîtées en~$\lambda$.
+\end{mfgdef}
+
+Les carrés orientés par~$(OA)$ de la sous-section~2.5 en sont le cas où $K_0$
+est un carré et $f$ la règle du milieu.
 
 \section{Fonctionnelle associée à une construction}
 
