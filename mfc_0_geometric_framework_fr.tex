@@ -157,10 +157,10 @@ triangle, déterminé par deux de ses angles, et le paramètre~$\lambda$.
 \section{Exemples de constructions}
 
 Cette section contiendra aussi des contre-exemples.\editnote{Contre-exemples à rédiger~: des objets qui ne sont pas des constructions au sens de la section~1.}
-Cette section définit cinq constructions~: les constructions circulaire et
-elliptique, puis trois autres constructions, qui servent d'exemples pour le
-théorème asymptotique du document~4, et enfin une famille de constructions qui
-contient la dernière d'entre elles.\editnote{À décider~: ajouter ou non une septième construction, les ellipses orientées par $(OA)$ de forme fixe (rapport des axes constant).}
+Cette section définit six constructions~: les constructions circulaire et
+elliptique, puis quatre autres constructions, qui servent d'exemples pour le
+théorème asymptotique du document~4~; la sous-section~2.6 définit une famille de
+constructions qui contient les deux dernières.
 
 Dans toute cette section, on prend $O$ comme origine, de sorte que
 $\lvert A\rvert=\lvert B\rvert=\lvert C\rvert=1$. Sauf pour la construction
@@ -352,6 +352,40 @@ des angles.
 
 Les carrés orientés par~$(OA)$ de la sous-section~2.5 en sont le cas où $K_0$
 est un carré et $f$ la règle du milieu.
+
+\subsection{Ellipses orientées par \texorpdfstring{$(OA)$}{(OA)} de forme fixe}
+
+\textbf{Construction.} Soit $b>0$ un réel fixé. $K_A(\lambda)$ est l'ellipse de
+centre~$A_0$, d'axes parallèle et perpendiculaire à $(OA)$, de demi-axes dans le
+rapport~$b$ (le second perpendiculaire à $(OA)$), dont le bord passe par~$A'$
+(figure~\ref{fig:ellipses-oa}). Avec $e_1=A-O$, $e_2$ le vecteur unitaire
+perpendiculaire et $c_i=\langle O-A_0,e_i\rangle$, le demi-axe porté par $(OA)$
+vaut $r(\lambda)$, avec
+\[
+r(\lambda)^2=(\lambda+c_1)^2+\frac{c_2^2}{b^2}.
+\]
+
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_ellipses_oa.pdf}{%
+  \includegraphics[width=0.55\textwidth]{fig_ellipses_oa.pdf}%
+}{%
+  \fbox{\parbox{0.55\textwidth}{\centering\small
+    Figure \texttt{fig\_ellipses\_oa.pdf} non encore générée.}}%
+}
+\caption{Ellipses de centre $A_0$, d'axe porté par $(OA)$, de demi-axes dans le rapport $b=0{,}5$, passant par $A$ et par $A'$, pour $\lambda=1{,}4$. Notebook~: \href{https://colab.research.google.com/github/StarFrizzy/MFC-docfigures/blob/main/0-geometric-framework/notebooks/fig_ellipses_oa.ipynb}{ouvrir dans Colab}.}
+\label{fig:ellipses-oa}
+\end{figure}
+
+\textbf{Emboîtement.} Comme pour les carrés orientés par $(OA)$
+(sous-section~2.5), $c_1+1>0$, donc $\lambda+c_1>0$ pour $\lambda\ge1$ et
+$r$ est croissant. Deux ellipses de même centre, de mêmes axes et de même
+rapport~$b$, de demi-axes différents, sont emboîtées~: les ellipses sont
+emboîtées pour tout triangle.
+
+C'est la construction de la sous-section~2.6 dans laquelle $K_0$ est l'ellipse
+de demi-axes $1$ selon~$e$ et $b$ selon la direction perpendiculaire, et $f$ la
+règle du milieu.
 
 \section{Fonctionnelle associée à une construction}
 

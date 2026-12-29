@@ -180,10 +180,10 @@ by two of its angles, and the parameter~$\lambda$.
 \section{Examples of constructions}
 
 This section will also contain counter-examples.\editnote{Counter-examples to be written: objects that are not constructions in the sense of Section~1.}
-This section defines five constructions: the circular and elliptic
-constructions, then three other constructions, which serve as examples for the
-asymptotic theorem of Document~4, and finally a family of constructions that
-contains the last of them.\editnote{To be decided: whether to add a seventh construction, the ellipses oriented by $(OA)$ of fixed shape (ratio of the axes constant).}
+This section defines six constructions: the circular and elliptic
+constructions, then four other constructions, which serve as examples for the
+asymptotic theorem of Document~4; Subsection~2.6 defines a family of
+constructions that contains the last two.
 
 Throughout this section, $O$ is taken as origin, so that
 $\lvert A\rvert=\lvert B\rvert=\lvert C\rvert=1$. Except for the circular
@@ -375,6 +375,39 @@ $K_0(A,B,C)$ does not depend on the angles.
 
 The squares oriented by~$(OA)$ of Subsection~2.5 are the case where $K_0$
 is a square and $f$ is the midpoint rule.
+
+\subsection{Ellipses oriented by \texorpdfstring{$(OA)$}{(OA)} of fixed shape}
+
+\textbf{Construction.} Let $b>0$ be a fixed real number. $K_A(\lambda)$ is the
+ellipse of centre~$A_0$, with axes parallel and perpendicular to $(OA)$, with
+semi-axes in the ratio~$b$ (the second perpendicular to $(OA)$), whose boundary
+passes through~$A'$ (Figure~\ref{fig:ellipses-oa}). With $e_1=A-O$, $e_2$ the
+perpendicular unit vector and $c_i=\langle O-A_0,e_i\rangle$, the semi-axis
+along $(OA)$ is $r(\lambda)$, with
+\[
+r(\lambda)^2=(\lambda+c_1)^2+\frac{c_2^2}{b^2}.
+\]
+
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_ellipses_oa.pdf}{%
+  \includegraphics[width=0.55\textwidth]{fig_ellipses_oa.pdf}%
+}{%
+  \fbox{\parbox{0.55\textwidth}{\centering\small
+    Figure \texttt{fig\_ellipses\_oa.pdf} not yet generated.}}%
+}
+\caption{Ellipses of centre $A_0$, with axis along $(OA)$, semi-axes in the ratio $b=0.5$, passing through $A$ and through $A'$, for $\lambda=1.4$. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFC-docfigures/blob/main/0-geometric-framework/notebooks/fig_ellipses_oa.ipynb}{open in Colab}.}
+\label{fig:ellipses-oa}
+\end{figure}
+
+\textbf{Nestedness.} As for the squares oriented by $(OA)$ (Subsection~2.5),
+$c_1+1>0$, so $\lambda+c_1>0$ for $\lambda\ge1$ and $r$ is increasing. Two
+ellipses with the same centre, the same axes and the same ratio~$b$, with
+different semi-axes, are nested: the ellipses are nested for every triangle.
+
+This is the construction of Subsection~2.6 in which $K_0$ is the ellipse with
+semi-axes $1$ along~$e$ and $b$ in the perpendicular direction, and $f$ is the
+midpoint rule.
 
 \section{Functional associated with a construction}
 
