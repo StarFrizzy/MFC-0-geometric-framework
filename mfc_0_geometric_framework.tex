@@ -102,7 +102,7 @@ see~\cite{lester}.\editnote{Pompeiu's theorem: triangle ``seen from a point~$P$'
 Let $ABC$ be such a triangle, and let $O$ be a centre of the triangle in the
 sense of Kimberling~\cite{kimberling-etc}, that is, a point defined from the
 triangle independently of its position, its size and the order of its
-vertices. Unless otherwise stated, $O = \Omega$; this is the case in particular for the circular and elliptic constructions.
+vertices. Unless otherwise stated, $O = \Omega$.
 
 \paragraph{The parameter~$\lambda$.}
 For a real number $\lambda \ge 1$, we denote by $A'$, $B'$, $C'$ the images of
@@ -178,14 +178,13 @@ by two of its angles, and the parameter~$\lambda$.
 \section{Examples of constructions}
 
 This section will also contain counter-examples.\editnote{Counter-examples to be written: objects that are not constructions in the sense of Section~1.}
-The circular construction and the elliptic construction are each the subject
-of an exhaustive study (Documents~2 and~3). This section defines three other
-constructions; they serve as examples for the asymptotic theorem of
-Document~4.\editnote{To be decided: whether to add a seventh construction, the ellipses oriented by $(OA)$ of fixed shape (ratio of the axes constant).}
+This section defines five constructions: the circular and elliptic
+constructions, then three other constructions, which serve as examples for the
+asymptotic theorem of Document~4.\editnote{To be decided: whether to add a seventh construction, the ellipses oriented by $(OA)$ of fixed shape (ratio of the axes constant).}
 
 Throughout this section, $O$ is taken as origin, so that
-$\lvert A\rvert=\lvert B\rvert=\lvert C\rvert=1$; $A_0$ is the midpoint
-of~$[BC]$, $u$ a unit vector along $(BC)$ and $v$ the unit vector
+$\lvert A\rvert=\lvert B\rvert=\lvert C\rvert=1$. Except for the circular
+construction (Subsection~2.1), $A_0$ is the midpoint of~$[BC]$; we write $u$ a unit vector along $(BC)$ and $v$ the unit vector
 perpendicular to $(BC)$ pointing towards~$A$. In the frame $(A_0;u,v)$:
 \begin{itemize}
 \item the point $O$ lies on the perpendicular bisector of $[BC]$, at signed
@@ -200,6 +199,60 @@ Since $A'=\lambda A$, the point $A'-A_0=\lambda(A-O)+(O-A_0)$ has coordinates
 \begin{equation}\label{eq:coords}
 x(\lambda)=\pm\lambda\sin(B-C),\qquad y(\lambda)=\cos A+\lambda\cos(B-C).
 \end{equation}
+
+\subsection{Circular construction}
+
+The circular construction is defined by the following two rules.
+\begin{itemize}
+\item The rule~$f$ is $f(Y,Z,O) = O$; hence $A_0 = B_0 = C_0 = O$.
+\item The rule~$K$ is: $K_{O,f}(X;Y,Z)(\lambda)$ is the disc of centre~$O$
+whose boundary passes through $X' = O + \lambda(X - O)$. Since $O$ is the
+centre of the circle of radius~$1$ circumscribed about the triangle, this disc
+has radius~$\lambda$.
+\end{itemize}
+In particular, $K_A(\lambda) = K_B(\lambda) = K_C(\lambda)$.
+
+We denote by $\mathcal{S}(T,\lambda)$ the functional $\mathcal{F}(T,\lambda)$ of the
+circular construction, and by $\mathcal{S}_A$, $\mathcal{S}_B$, $\mathcal{S}_C$ its
+contributions $\mathcal{F}_A$, $\mathcal{F}_B$, $\mathcal{F}_C$.
+
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_circle_construction.pdf}{%
+  \includegraphics[width=0.55\textwidth]{fig_circle_construction.pdf}%
+}{%
+  \fbox{\parbox{0.55\textwidth}{\centering\small
+    Figure \texttt{fig\_circle\_construction.pdf} not yet generated.}}%
+}
+\caption{Circular construction for $\lambda = 1.4$. The points $A_0$, $B_0$, $C_0$ coincide with~$O$; the shape $K_A(1)$ is the disc bounded by the circumscribed circle, and $K_A(1.4)$ is the disc of centre~$O$ whose boundary passes through~$A'$. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFC-docfigures/blob/main/2-circle-construction/notebooks/fig_circle_construction.ipynb}{open in Colab}.}
+\label{fig:circle-construction}
+\end{figure}
+
+\subsection{Elliptic construction}
+
+The elliptic construction is defined by the following two rules.
+\begin{itemize}
+\item The rule~$f$ is $f(Y,Z,O)=\tfrac12(Y+Z)$, the midpoint of~$[YZ]$; hence
+$A_0$, $B_0$, $C_0$ are the midpoints of the sides $[BC]$, $[CA]$, $[AB]$.
+\item The rule~$K$ is: $K_{O,f}(X;Y,Z)(\lambda)$ is the filled ellipse with
+foci $Y$ and~$Z$ whose boundary passes through $X' = O + \lambda(X - O)$. Its
+centre of symmetry is the midpoint~$f(Y,Z,O)$ of its foci.
+\end{itemize}
+
+\textbf{Nestedness.} For~$X=A$, the semi-major axis of $K_A(\lambda)$ is
+$\tfrac12\varphi(\lambda)$, with
+$\varphi(\lambda)=\lvert\lambda A-B\rvert+\lvert\lambda A-C\rvert$. The
+function~$\varphi$ is convex and, since $\langle A,B\rangle=\cos 2C$ and
+$\langle A,C\rangle=\cos 2B$,
+\[
+\varphi'(1)=\frac{\langle A,A-B\rangle}{\lvert A-B\rvert}
++\frac{\langle A,A-C\rangle}{\lvert A-C\rvert}
+=\frac{2\sin^2 C}{\lvert A-B\rvert}+\frac{2\sin^2 B}{\lvert A-C\rvert}>0 .
+\]
+Hence $\varphi$ is strictly increasing on $[1,+\infty)$. Two ellipses with the
+same foci and different major axes have disjoint boundaries, and the smaller
+one lies in the interior of the larger one: the ellipses are nested for every
+triangle. The same holds at $B$ and~$C$ by circular permutation.
 
 \subsection{Squares parallel to the opposite side}
 

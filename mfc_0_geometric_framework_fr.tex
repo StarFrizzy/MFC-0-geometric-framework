@@ -79,8 +79,7 @@ voir~\cite{lester}.\editnote{Théorème de Pompeiu~: triangle «~vu d'un point~$
 Soit $ABC$ un tel triangle, et soit $O$ un centre du triangle au sens de
 Kimberling~\cite{kimberling-etc}, c'est-à-dire un point défini à partir du
 triangle, indépendamment de sa position, de sa taille et de l'ordre de ses
-sommets. Sauf mention contraire, $O = \Omega$~; c'est le cas en particulier pour les constructions circulaire et
-elliptique.
+sommets. Sauf mention contraire, $O = \Omega$.
 
 \paragraph{Le paramètre~$\lambda$.}
 Pour un réel $\lambda \ge 1$, on note $A'$, $B'$, $C'$ les images de $A$, $B$,
@@ -156,14 +155,13 @@ triangle, déterminé par deux de ses angles, et le paramètre~$\lambda$.
 \section{Exemples de constructions}
 
 Cette section contiendra aussi des contre-exemples.\editnote{Contre-exemples à rédiger~: des objets qui ne sont pas des constructions au sens de la section~1.}
-La construction circulaire et la construction elliptique font chacune l'objet
-d'une étude exhaustive (documents~2 et~3). Cette section définit trois autres
-constructions~; elles servent d'exemples pour le théorème asymptotique du
-document~4.\editnote{À décider~: ajouter ou non une septième construction, les ellipses orientées par $(OA)$ de forme fixe (rapport des axes constant).}
+Cette section définit cinq constructions~: les constructions circulaire et
+elliptique, puis trois autres constructions, qui servent d'exemples pour le
+théorème asymptotique du document~4.\editnote{À décider~: ajouter ou non une septième construction, les ellipses orientées par $(OA)$ de forme fixe (rapport des axes constant).}
 
 Dans toute cette section, on prend $O$ comme origine, de sorte que
-$\lvert A\rvert=\lvert B\rvert=\lvert C\rvert=1$~; $A_0$ est le milieu
-de~$[BC]$, $u$ un vecteur unitaire de $(BC)$ et $v$ le vecteur unitaire
+$\lvert A\rvert=\lvert B\rvert=\lvert C\rvert=1$. Sauf pour la construction
+circulaire (sous-section~2.1), $A_0$ est le milieu de~$[BC]$~; on note $u$ un vecteur unitaire de $(BC)$ et $v$ le vecteur unitaire
 perpendiculaire à $(BC)$ dirigé vers~$A$. Dans le repère $(A_0;u,v)$~:
 \begin{itemize}
 \item le point $O$ est sur la médiatrice de $[BC]$, à la distance signée
@@ -178,6 +176,61 @@ Comme $A'=\lambda A$, le point $A'-A_0=\lambda(A-O)+(O-A_0)$ a pour coordonnées
 \begin{equation}\label{eq:coords}
 x(\lambda)=\pm\lambda\sin(B-C),\qquad y(\lambda)=\cos A+\lambda\cos(B-C).
 \end{equation}
+
+\subsection{Construction circulaire}
+
+La construction circulaire est définie par les deux règles suivantes.
+\begin{itemize}
+\item La règle~$f$ est $f(Y,Z,O) = O$~; ainsi $A_0 = B_0 = C_0 = O$.
+\item La règle~$K$ est la suivante~: $K_{O,f}(X;Y,Z)(\lambda)$ est le disque
+de centre~$O$ dont le bord passe par $X' = O + \lambda(X - O)$. Le point~$O$
+étant le centre du cercle de rayon~$1$ circonscrit au triangle, ce disque a
+pour rayon~$\lambda$.
+\end{itemize}
+En particulier, $K_A(\lambda) = K_B(\lambda) = K_C(\lambda)$.
+
+On note $\mathcal{S}(T,\lambda)$ la fonctionnelle $\mathcal{F}(T,\lambda)$ de la
+construction circulaire, et $\mathcal{S}_A$, $\mathcal{S}_B$, $\mathcal{S}_C$ ses
+contributions $\mathcal{F}_A$, $\mathcal{F}_B$, $\mathcal{F}_C$.
+
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_circle_construction.pdf}{%
+  \includegraphics[width=0.55\textwidth]{fig_circle_construction.pdf}%
+}{%
+  \fbox{\parbox{0.55\textwidth}{\centering\small
+    Figure \texttt{fig\_circle\_construction.pdf} non encore générée.}}%
+}
+\caption{Construction circulaire pour $\lambda = 1{,}4$. Les points $A_0$, $B_0$, $C_0$ sont confondus avec~$O$~; la forme $K_A(1)$ est le disque limité par le cercle circonscrit, et $K_A(1{,}4)$ est le disque de centre~$O$ dont le bord passe par~$A'$. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFC-docfigures/blob/main/2-circle-construction/notebooks/fig_circle_construction.ipynb}{open in Colab}.}
+\label{fig:circle-construction}
+\end{figure}
+
+\subsection{Construction elliptique}
+
+La construction elliptique est définie par les deux règles suivantes.
+\begin{itemize}
+\item La règle~$f$ est $f(Y,Z,O)=\tfrac12(Y+Z)$, le milieu de~$[YZ]$~; ainsi
+$A_0$, $B_0$, $C_0$ sont les milieux des côtés $[BC]$, $[CA]$, $[AB]$.
+\item La règle~$K$ est la suivante~: $K_{O,f}(X;Y,Z)(\lambda)$ est l'ellipse
+pleine de foyers $Y$ et~$Z$ dont le bord passe par $X' = O + \lambda(X - O)$.
+Son centre de symétrie est le milieu~$f(Y,Z,O)$ de ses foyers.
+\end{itemize}
+
+\textbf{Emboîtement.} Pour~$X=A$, le demi-grand axe de $K_A(\lambda)$ vaut
+$\tfrac12\varphi(\lambda)$, avec
+$\varphi(\lambda)=\lvert\lambda A-B\rvert+\lvert\lambda A-C\rvert$. La
+fonction~$\varphi$ est convexe et, comme $\langle A,B\rangle=\cos 2C$ et
+$\langle A,C\rangle=\cos 2B$,
+\[
+\varphi'(1)=\frac{\langle A,A-B\rangle}{\lvert A-B\rvert}
++\frac{\langle A,A-C\rangle}{\lvert A-C\rvert}
+=\frac{2\sin^2 C}{\lvert A-B\rvert}+\frac{2\sin^2 B}{\lvert A-C\rvert}>0 .
+\]
+Donc $\varphi$ est strictement croissante sur $[1,+\infty[$. Deux ellipses de
+mêmes foyers dont les grands axes sont différents ont des bords disjoints, et
+la plus petite est contenue dans l'intérieur de la plus grande~: les ellipses
+sont emboîtées pour tout triangle. Il en va de même en $B$ et~$C$ par
+permutation circulaire.
 
 \subsection{Carrés parallèles au côté opposé}
 
