@@ -301,6 +301,8 @@ contributions $\mathcal{F}_A$, $\mathcal{F}_B$, $\mathcal{F}_C$.
 \label{fig:circle-construction}
 \end{figure}
 
+\textbf{Compatibility.} Let $s$ be a similarity of ratio~$k$, reflections included. It maps the vertices, the centre~$O$ and the point~$X_0=f(Y,Z,O)$ to the corresponding points of the image triangle, by compatibility of $O$ and~$f$, and also $X'$, since $s\bigl(O+\lambda(X-O)\bigr)=s(O)+\lambda\bigl(s(X)-s(O)\bigr)$. It therefore maps the disc centred at~$O$ whose boundary passes through~$X'$ to the corresponding disc of the image triangle: the rule~$K$ is compatible with similarities.
+
 \subsection{Elliptic construction}
 
 The elliptic construction is defined by the following two rules.
@@ -327,13 +329,14 @@ same foci and different major axes have disjoint boundaries, and the smaller
 one lies in the interior of the larger one: the ellipses are nested for every
 triangle. The same holds at $B$ and~$C$ by circular permutation.
 
+\textbf{Compatibility.} Let $s$ be a similarity of ratio~$k$, reflections included. It maps the vertices, the centre~$O$ and the point~$X_0=f(Y,Z,O)$ to the corresponding points of the image triangle, by compatibility of $O$ and~$f$, and also $X'$, since $s\bigl(O+\lambda(X-O)\bigr)=s(O)+\lambda\bigl(s(X)-s(O)\bigr)$. Since $s$ multiplies all distances by~$k$, it maps the filled ellipse with foci $Y$ and~$Z$ whose boundary passes through~$X'$, the set of points~$P$ such that $\lvert P-Y\rvert+\lvert P-Z\rvert\le\lvert X'-Y\rvert+\lvert X'-Z\rvert$, to the corresponding ellipse of the image triangle: the rule~$K$ is compatible with similarities.
+
 \subsection{Squares parallel to the opposite side}
 
 \textbf{Construction.} $K_A(\lambda)$ is the square of centre~$A_0$, with sides
 parallel and perpendicular to $(BC)$, whose boundary passes through~$A'$
 (Figure~\ref{fig:squares-side}); $K_B$ and $K_C$ are defined in the same way
-from $[CA]$ and $[AB]$. These squares are defined from $A_0$, $(BC)$ and $A'$
-only, hence compatible with similarities. Their half-side is
+from $[CA]$ and $[AB]$. Their half-side is
 $s(\lambda)=\max\bigl(\lvert x(\lambda)\rvert,\lvert y(\lambda)\rvert\bigr)$.
 
 \begin{figure}[H]
@@ -357,6 +360,8 @@ $\lvert x(1)\rvert-y(1)=\sin\delta-\cos\delta-\cos A
 $\lvert y\rvert$ decreases, $\lvert x\rvert$ increases from a value at least
 $\lvert y\rvert$, so $s=\lvert x\rvert$ is non-decreasing there; afterwards both
 are non-decreasing. Hence the squares are nested for every triangle.
+
+\textbf{Compatibility.} Let $s$ be a similarity of ratio~$k$, reflections included. It maps the vertices, the centre~$O$ and the point~$X_0=f(Y,Z,O)$ to the corresponding points of the image triangle, by compatibility of $O$ and~$f$, and also $X'$, since $s\bigl(O+\lambda(X-O)\bigr)=s(O)+\lambda\bigl(s(X)-s(O)\bigr)$. It also maps the line~$(YZ)$ to the corresponding line, preserves parallelism and orthogonality, and maps a square to a square; it therefore maps $K_X(\lambda)$ to the corresponding square of the image triangle: the rule~$K$ is compatible with similarities.
 
 \subsection{Ellipses of fixed shape}
 
@@ -387,6 +392,8 @@ smooth.
 \]
 so the ellipses are nested for every triangle. (With the major axis parallel
 to $(BC)$ instead, nestedness fails for some obtuse triangles.)
+
+\textbf{Compatibility.} Let $s$ be a similarity of ratio~$k$, reflections included. It maps the vertices, the centre~$O$ and the point~$X_0=f(Y,Z,O)$ to the corresponding points of the image triangle, by compatibility of $O$ and~$f$, and also $X'$, since $s\bigl(O+\lambda(X-O)\bigr)=s(O)+\lambda\bigl(s(X)-s(O)\bigr)$. It also maps the line~$(YZ)$ to the corresponding line, preserves orthogonality and ratios of lengths, and maps an ellipse to an ellipse; it therefore maps the ellipse centred at~$X_0$, with axes in ratio~$2$, major axis perpendicular to~$(YZ)$, whose boundary passes through~$X'$, to the corresponding ellipse of the image triangle: the rule~$K$ is compatible with similarities.
 
 \subsection{Squares oriented by \texorpdfstring{$(OA)$}{(OA)}}
 
@@ -420,6 +427,8 @@ nested for every triangle.
 
 \clearpage
 
+\textbf{Compatibility.} Let $s$ be a similarity of ratio~$k$, reflections included. It maps the vertices, the centre~$O$ and the point~$X_0=f(Y,Z,O)$ to the corresponding points of the image triangle, by compatibility of $O$ and~$f$, and also $X'$, since $s\bigl(O+\lambda(X-O)\bigr)=s(O)+\lambda\bigl(s(X)-s(O)\bigr)$. It also maps the line~$(OX)$ to the corresponding line, preserves parallelism and orthogonality, and maps a square to a square; it therefore maps $K_X(\lambda)$ to the corresponding square of the image triangle: the rule~$K$ is compatible with similarities.
+
 \subsection{Constructions by a convex set \texorpdfstring{$K_0$}{K0} oriented by \texorpdfstring{$(OX)$}{(OX)}}
 
 \begin{mfgdef}
@@ -445,6 +454,13 @@ $K_0(A,B,C)$ does not depend on the angles.
 
 The squares oriented by~$(OA)$ of Subsection~2.5 are the case where $K_0$
 is a square and $f$ is the midpoint rule.
+
+\textbf{Compatibility.} Assume the rule~$f$ compatible with similarities. Let $s$ be a similarity of ratio~$k$, with linear part~$kL$, where $L$ is a rotation or a reflection; it preserves the angles of the triangle, so $K_0$, $e$ and $g$ are the same for the image triangle. It maps $X_0$ and~$X'$ to the corresponding points (see Subsection~2.1), and $X-O$ to $kL(X-O)$.
+\begin{itemize}
+\item If $L$ is a rotation, the rotation associated with the image triangle is $L\rho_X$, and the factor is $g\bigl(\rho_X^{-1}L^{-1}kL(X'-X_0)\bigr)=k\,r_X(\lambda)$, by homogeneity of~$g$.
+\item If $L$ is a reflection, let $\tau$ be the reflection in~$\mathbb{R}e$; the rotation mapping $e$ to $L(X-O)$ is $L\rho_X\tau$, since $\tau(e)=e$. Since $K_0$ and~$g$ are symmetric with respect to~$\mathbb{R}e$, we have $\tau(K_0)=K_0$ and $g\circ\tau=g$, whence a factor $k\,r_X(\lambda)$ and the shape $(L\rho_X\tau)(K_0)=L\rho_X(K_0)$.
+\end{itemize}
+In both cases, the shape of the image triangle at the vertex~$s(X)$ is $s(X_0)+k\,r_X(\lambda)\,L\rho_X(K_0)=s\bigl(K_X(\lambda)\bigr)$: the rule~$K$ is compatible with similarities, reflections included. This is where the symmetry of~$K_0$ with respect to~$\mathbb{R}e$ is used.
 
 \subsection{Ellipses oriented by \texorpdfstring{$(OA)$}{(OA)} of fixed shape}
 
@@ -478,6 +494,8 @@ different semi-axes, are nested: the ellipses are nested for every triangle.
 This is the construction of Subsection~2.6 in which $K_0$ is the ellipse with
 semi-axes $1$ along~$e$ and $b$ in the perpendicular direction, and $f$ is the
 midpoint rule.
+
+\textbf{Compatibility.} The ellipse with semi-axes $1$ along~$e$ and $b$ in the perpendicular direction is symmetric with respect to~$\mathbb{R}e$, and the midpoint rule is compatible with similarities; compatibility therefore follows from Subsection~2.6.
 
 \section{Functional associated with a construction}
 
